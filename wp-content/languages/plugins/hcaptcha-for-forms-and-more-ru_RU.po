@@ -1,0 +1,1632 @@
+# Translation of Plugins - hCaptcha for WP - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - hCaptcha for WP - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-08-17 18:54:59+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - hCaptcha for WP - Stable (latest release)\n"
+
+#: src/php/CF7/Admin.php:126
+msgid "Live Form"
+msgstr "Живая форма"
+
+#: src/php/CF7/Admin.php:118
+msgid "The Stripe payment element already contains an invisible hCaptcha. No need to add it to the form."
+msgstr "Элемент оплаты Stripe уже содержит невидимый hCaptcha. Нет необходимости добавлять его в форму."
+
+#: src/php/Admin/Notifications.php:423
+msgid "of"
+msgstr "из"
+
+#: src/php/Admin/Notifications.php:346
+msgid "Use live form"
+msgstr "Используйте живую форму"
+
+#: src/php/Admin/Notifications.php:343
+msgid "With the hCaptcha plugin, you can see a live form on the form edit admin page."
+msgstr "С плагином hCaptcha вы можете видеть живую форму на странице редактирования формы в админ-панели."
+
+#: src/php/Admin/Notifications.php:342
+msgid "Live form in Contact Form 7 admin"
+msgstr "Живая форма в админке Contact Form 7"
+
+#: src/php/Admin/Notifications.php:279
+msgid "See an example"
+msgstr "Смотрите пример"
+
+#: src/php/Admin/Notifications.php:276
+msgid "Add hCaptcha to Elementor Pro Form in the Elementor admin editor."
+msgstr "Добавьте hCaptcha в форму Elementor Pro в редакторе администратора Elementor."
+
+#: src/php/Admin/Notifications.php:275
+msgid "Add hCaptcha to Elementor Pro Form"
+msgstr "Добавьте hCaptcha к форме Elementor Pro."
+
+#. translators: 1: Theme name.
+#: src/php/Settings/Integrations.php:866
+msgid "Please install %s theme manually."
+msgstr "Пожалуйста, установите тему %s вручную."
+
+#. translators: 1: Plugin name.
+#: src/php/Settings/Integrations.php:860
+msgid "Please install %s plugin manually."
+msgstr "Пожалуйста, установите плагин %s вручную."
+
+#: src/php/Admin/Notifications.php:270
+msgid "Try auto-activation"
+msgstr "Попробуйте автоактивацию"
+
+#: src/php/Admin/Notifications.php:267
+msgid "Automatic activation of dependent plugins on the Integrations page. Try to activate Elementor or Woo Wishlists."
+msgstr "Автоматическое активирование зависимых плагинов на странице Интеграций. Попробуйте активировать Elementor или Woo Wishlists."
+
+#: src/php/Admin/Notifications.php:266
+msgid "Activation of dependent plugins"
+msgstr "Активация зависимых плагинов"
+
+#. Plugin Name of the plugin
+#: hcaptcha.php
+msgid "hCaptcha for WP"
+msgstr "hCaptcha для WP"
+
+#: src/php/Settings/ListPageBase.php:418
+msgid "Last 1 year"
+msgstr "1 год"
+
+#: src/php/Settings/ListPageBase.php:417
+msgid "Last 90 days"
+msgstr "90 дней"
+
+#: src/php/Settings/ListPageBase.php:416
+msgid "Last 30 days"
+msgstr "30 дней"
+
+#: src/php/Settings/ListPageBase.php:415
+msgid "Last 7 days"
+msgstr "7 дней"
+
+#: src/php/Settings/ListPageBase.php:414
+msgid "Yesterday"
+msgstr "Вчера"
+
+#: src/php/Settings/ListPageBase.php:413
+msgid "Today"
+msgstr "Сегодня"
+
+#: src/php/Settings/ListPageBase.php:237
+msgid "Apply"
+msgstr "Применить"
+
+#: src/php/Settings/ListPageBase.php:217
+msgid "Datepicker options"
+msgstr "Настройки даты"
+
+#: src/php/Settings/General.php:393
+msgid "When on, the hCaptcha admin menu is placed under Settings."
+msgstr "Когда включено, меню администратора hCaptcha размещается в разделе \"Настройки\"."
+
+#: src/php/Settings/General.php:391
+msgid "Tabs"
+msgstr "Вкладки"
+
+#: src/php/Settings/General.php:387
+msgid "Tabs Menu Under Settings"
+msgstr "Меню со вкладками в Настройках"
+
+#: src/php/Settings/General.php:382
+msgid "Force"
+msgstr "Форсировать"
+
+#: src/php/Settings/SystemInfo.php:92
+msgid "Cannot copy info to the clipboard."
+msgstr "Невозможно скопировать информацию в буфер обмена."
+
+#: src/php/Admin/Events/FormsTable.php:173
+msgid "Table ordered by Served Count."
+msgstr "Таблица упорядочена по количеству обслуженных."
+
+#: src/php/Admin/Events/EventsTable.php:168
+msgid "Table ordered by Date GMT."
+msgstr "Таблица упорядочена по дате по Гринвичу."
+
+#: src/php/Admin/Events/EventsTable.php:168
+msgid "Date GMT"
+msgstr "Дата GMT"
+
+#: src/php/Admin/Events/EventsTable.php:167
+#: src/php/Admin/Events/FormsTable.php:167
+msgid "Table ordered by Form Id."
+msgstr "Таблица упорядочена по Id формы."
+
+#: src/php/Admin/Events/EventsTable.php:166
+#: src/php/Admin/Events/FormsTable.php:161
+msgid "Table ordered by Source."
+msgstr "Таблица упорядочена по источнику."
+
+#: src/php/Admin/Events/EventsTable.php:126
+#: src/php/Admin/Events/FormsTable.php:118
+msgid "Number of items per page:"
+msgstr "Количество элементов на странице."
+
+#: src/php/Settings/Integrations.php:326
+msgid "Register"
+msgstr "Регистрация"
+
+#: src/php/Settings/General.php:695
+msgid "hCaptcha Enterprise Required"
+msgstr "Требуется hCaptcha Enterprise"
+
+#: src/php/Settings/General.php:687
+msgid "hCaptcha Pro Required"
+msgstr "Требуется hCaptcha Pro"
+
+#: src/php/Settings/General.php:605
+msgid "- Select Property -"
+msgstr "- Выберите свойство -"
+
+#: src/php/Settings/General.php:571
+msgid "Allow collecting of User Agent headers of users sending forms."
+msgstr "Разрешить сбор заголовков User Agent пользователей, отправляющих формы."
+
+#: src/php/Settings/General.php:569
+msgid "Collect User Agent"
+msgstr "Собирать User Agent"
+
+#: src/php/Settings/General.php:563
+msgid "Allow collecting of IP addresses from which forms were sent."
+msgstr "Разрешить сбор IP-адресов, с которых были отправлены формы."
+
+#: src/php/Settings/General.php:561
+msgid "Collect IP"
+msgstr "Собирать IP"
+
+#: src/php/Settings/General.php:557
+msgid "Collection"
+msgstr "Сбор"
+
+#: src/php/Settings/General.php:554
+msgid "By turning the statistics on, you agree to the collection of non-personal data to improve the plugin."
+msgstr "Включая статистику, вы соглашаетесь на сбор неперсональных данных для улучшения плагина."
+
+#: src/php/Settings/General.php:552
+msgid "Enable Statistics"
+msgstr "Включить статистику"
+
+#: src/php/Settings/General.php:548 src/php/Settings/General.php:653
+msgid "Statistics"
+msgstr "Статистика"
+
+#: src/php/Settings/General.php:426
+msgid "Set property value."
+msgstr "Установить значение свойства."
+
+#: src/php/Settings/General.php:423
+msgid "Value"
+msgstr "Значение"
+
+#: src/php/Settings/General.php:420
+msgid "Select custom theme property."
+msgstr "Выберите свойство пользовательской темы."
+
+#: src/php/Settings/General.php:416
+msgid "Property"
+msgstr "Свойство"
+
+#: src/php/Settings/General.php:384
+msgid "Force hCaptcha check before submit."
+msgstr "Принудительно проверять hCaptcha перед отправкой."
+
+#: src/php/Settings/FormsPage.php:165
+msgid "It is an example of the Forms page."
+msgstr "Это пример страницы Формы."
+
+#. translators: 1: Statistics link.
+#: src/php/Settings/FormsPage.php:152
+msgid "Want to see forms statistics? Please turn on the %1$s on the General settings page."
+msgstr "Хотите увидеть статистику форм? Пожалуйста, включите %1$s на странице настроек."
+
+#: src/php/Settings/FormsPage.php:50
+msgid "Forms"
+msgstr "Формы"
+
+#: src/php/Settings/EventsPage.php:195 src/php/Settings/FormsPage.php:177
+msgid "Your browser does not support the canvas element."
+msgstr "Ваш браузер не поддерживает элемент canvas."
+
+#: src/php/Settings/EventsPage.php:183
+msgid "It is an example of the Events page."
+msgstr "Это пример страницы События."
+
+#: src/php/Settings/EventsPage.php:175
+msgid "Pro account"
+msgstr "Учётная запись Pro"
+
+#: src/php/Settings/EventsPage.php:169 src/php/Settings/FormsPage.php:157
+msgid "Statistics switch"
+msgstr "Переключатель статистики"
+
+#. translators: 1: Statistics link, 2: Pro account link.
+#: src/php/Settings/EventsPage.php:164
+msgid "Want to see events statistics? Please turn on the %1$s on the General settings page and upgrade to %2$s."
+msgstr "Хотите увидеть статистику событий? Пожалуйста, включите %1$s на странице настроек и обновитесь до %2$s."
+
+#: src/php/Settings/EventsPage.php:141
+msgid "Failed"
+msgstr "Неудачные"
+
+#: src/php/Settings/EventsPage.php:140
+msgid "Succeed"
+msgstr "Успешные"
+
+#: src/php/Settings/EventsPage.php:57
+msgid "Events"
+msgstr "События"
+
+#: src/php/Admin/Notifications.php:261
+msgid "Turn on force"
+msgstr "Включить принудительную проверку"
+
+#: src/php/Admin/Notifications.php:258
+msgid "Force hCaptcha check before submitting the form and simplify the user experience."
+msgstr "Принудительно проверять hCaptcha перед отправкой формы и упрощать дейтвия пользователя."
+
+#: src/php/Admin/Notifications.php:257 src/php/Settings/General.php:378
+msgid "Force hCaptcha"
+msgstr "Принудительно проверять hCaptcha"
+
+#: src/php/Admin/Notifications.php:242
+msgid "upgrade to Pro"
+msgstr "обновить до Pro"
+
+#. translators: 1: statistics switch link, 2: Pro link, 3: the 'forms' page
+#. link.
+#: src/php/Admin/Notifications.php:233
+msgid "%1$s events statistics and %2$s to %3$s complete statistics on form events."
+msgstr "%1$s статистику событий and %2$s для того, чтобы %3$s полную статистику событий формы."
+
+#: src/php/Admin/Notifications.php:230
+msgid "Events admin page"
+msgstr "Страница События"
+
+#: src/php/Admin/Notifications.php:225 src/php/Admin/Notifications.php:252
+msgid "Turn on stats"
+msgstr "Включите статистику"
+
+#: src/php/Admin/Notifications.php:220 src/php/Admin/Notifications.php:247
+msgid "see"
+msgstr "увидеть"
+
+#: src/php/Admin/Notifications.php:215 src/php/Admin/Notifications.php:237
+msgid "Turn on"
+msgstr "Включите"
+
+#. translators: 1: statistics switch link, 2: the 'forms' page link.
+#: src/php/Admin/Notifications.php:211
+msgid "%1$s events statistics and %2$s how your forms are used."
+msgstr "%1$s статистику событий и %2$s, как используются ваши формы."
+
+#: src/php/Admin/Notifications.php:208
+msgid "Events statistics and Forms admin page"
+msgstr "Статистика событий и страница Формы"
+
+#: src/php/Admin/Events/FormsTable.php:100
+#: src/php/Admin/Events/FormsTable.php:172 src/php/Settings/FormsPage.php:130
+msgid "Served"
+msgstr "Обслужено"
+
+#: src/php/Admin/Events/EventsTable.php:108
+msgid "Date"
+msgstr "Дата"
+
+#: src/php/Admin/Events/EventsTable.php:107
+msgid "Errors"
+msgstr "Ошибки"
+
+#: src/php/Admin/Events/EventsTable.php:106
+msgid "User Agent"
+msgstr "User Agent"
+
+#: src/php/Admin/Events/EventsTable.php:105
+msgid "IP"
+msgstr "IP"
+
+#: src/php/Admin/Events/EventsTable.php:104
+#: src/php/Admin/Events/EventsTable.php:167
+#: src/php/Admin/Events/FormsTable.php:99
+#: src/php/Admin/Events/FormsTable.php:166
+msgid "Form Id"
+msgstr "Id формы"
+
+#: src/php/Admin/Events/EventsTable.php:103
+#: src/php/Admin/Events/EventsTable.php:166
+#: src/php/Admin/Events/FormsTable.php:98
+#: src/php/Admin/Events/FormsTable.php:160
+msgid "Source"
+msgstr "Источник"
+
+#: src/php/Settings/Integrations.php:318 src/php/Settings/Integrations.php:325
+msgid "Login"
+msgstr "Логин"
+
+#: src/php/Settings/General.php:769
+msgid "Before checking the site config, please complete the Active hCaptcha in the current section."
+msgstr "Перед проверкой конфигурации сайта, пожалуйста, решите Активную hCaptcha в текущем разделе."
+
+#: src/php/Settings/General.php:767
+msgid "Checking site config..."
+msgstr "Проверка конфигурации сайта..."
+
+#: src/php/Admin/Notifications.php:203
+msgid "Get started"
+msgstr "Начало работы"
+
+#: src/php/Admin/Notifications.php:200
+msgid "The hCaptcha plugin commenced support for Enterprise features. Solve your fraud and abuse problem today."
+msgstr "Плагин hCaptcha начал поддержку функций для предприятий. Решите свою проблему с мошенничеством и злоупотреблением уже сегодня."
+
+#: src/php/Admin/Notifications.php:199
+msgid "Support for Enterprise features"
+msgstr "Поддержка функций для предприятий"
+
+#: src/php/Admin/Notifications.php:185
+msgid "Rate"
+msgstr "Поставить оценку"
+
+#: src/php/Admin/Notifications.php:169
+msgid "Rate hCaptcha plugin"
+msgstr "Оцените плагин hCaptcha"
+
+#: src/php/Settings/Integrations.php:871 src/php/Settings/ListPageBase.php:234
+msgid "Cancel"
+msgstr "Отменить"
+
+#: src/php/GravityForms/Field.php:278 src/php/NF/NF.php:179
+#: src/php/Settings/General.php:770 src/php/Settings/Integrations.php:870
+#: src/php/Settings/SystemInfo.php:93
+msgid "OK"
+msgstr "OK"
+
+#: src/php/Settings/Integrations.php:869
+msgid "Unexpected error."
+msgstr "Непредвиденная ошибка."
+
+#: src/php/Settings/Integrations.php:868
+msgid "Cannot deactivate the only theme on the site."
+msgstr "Невозможно деактивировать единственную тему на сайте."
+
+#: src/php/Settings/Integrations.php:867
+msgid "Select theme to activate:"
+msgstr "Выберите тему для активации:"
+
+#: src/php/Settings/Integrations.php:757
+msgid "Search plugins and themes..."
+msgstr "Искать плагины и темы..."
+
+#: src/php/Settings/General.php:917
+msgid "Cannot save section status."
+msgstr "Не удается сохранить статус раздела."
+
+#: src/php/includes/request.php:149
+msgid "Cannot decode hCaptcha server response."
+msgstr "Не удается расшифровать ответ сервера hCaptcha."
+
+#: src/php/Settings/General.php:485
+msgid "Backend"
+msgstr "Бэкенд"
+
+#: src/php/Admin/Notifications.php:194
+msgid "Start search"
+msgstr "Начать поиск"
+
+#: src/php/Admin/Notifications.php:191
+msgid "Now you can search for plugin an themes on the Integrations page."
+msgstr "Теперь вы можете искать плагины и темы на странице Интеграции."
+
+#: src/php/Admin/Notifications.php:190
+msgid "Search on Integrations page"
+msgstr "Поиск на странице Интеграций"
+
+#: src/php/Settings/General.php:479
+msgid "Sentry"
+msgstr "Сторож"
+
+#: src/php/Settings/General.php:473
+msgid "Report API"
+msgstr "API отчётов"
+
+#: src/php/Settings/General.php:467
+msgid "Image Host"
+msgstr "Хост изображений"
+
+#: src/php/Settings/General.php:461
+msgid "Host"
+msgstr "Хост"
+
+#: src/php/Settings/General.php:455
+msgid "Endpoint"
+msgstr "Эндпойнт"
+
+#: src/php/Settings/General.php:449
+msgid "Asset Host"
+msgstr "Хост ассетов"
+
+#: src/php/Settings/General.php:446 src/php/Settings/General.php:452
+#: src/php/Settings/General.php:458 src/php/Settings/General.php:464
+#: src/php/Settings/General.php:470 src/php/Settings/General.php:476
+#: src/php/Settings/General.php:482 src/php/Settings/General.php:489
+msgid "See Enterprise docs."
+msgstr "Смотрите документацию Enterprise."
+
+#: src/php/Settings/General.php:442
+msgid "API Host"
+msgstr "Хост API"
+
+#: src/php/Settings/Integrations.php:186
+msgid "Affiliates Register Form"
+msgstr "Форма Affiliates Register"
+
+#: src/php/Settings/Integrations.php:185
+msgid "Affiliates Login Form"
+msgstr "Форма Affiliates Login"
+
+#: src/php/Settings/General.php:368
+msgid "Test: Enterprise Account (Bot Detected)"
+msgstr "Тест: Учётная запись предприятия (обнаружен бот)"
+
+#: src/php/Settings/General.php:367
+msgid "Test: Enterprise Account (Safe End User)"
+msgstr "Тест: Учётная запись предприятия (безопасный конечный пользователь)"
+
+#: src/php/Settings/General.php:366
+msgid "Test: Publisher Account"
+msgstr "Тест: Учётная запись издателя"
+
+#: src/php/Settings/General.php:365
+msgid "Live"
+msgstr "Реальный"
+
+#: src/php/Settings/General.php:352
+msgid "Zulu"
+msgstr "Зулусский"
+
+#: src/php/Settings/General.php:351
+msgid "Yoruba"
+msgstr "Йоруба"
+
+#: src/php/Settings/General.php:350
+msgid "Yiddish"
+msgstr "Идиш"
+
+#: src/php/Settings/General.php:349
+msgid "Xhosa"
+msgstr "Коса"
+
+#: src/php/Settings/General.php:348
+msgid "Welsh"
+msgstr "Валлийский"
+
+#: src/php/Settings/General.php:347
+msgid "Vietnamese"
+msgstr "Вьетнамский"
+
+#: src/php/Settings/General.php:346
+msgid "Uzbek"
+msgstr "Узбекский"
+
+#: src/php/Settings/General.php:345
+msgid "Urdu"
+msgstr "Урду"
+
+#: src/php/Settings/General.php:344
+msgid "Ukrainian"
+msgstr "Украинский"
+
+#: src/php/Settings/General.php:343
+msgid "Uyghur"
+msgstr "Уйгур"
+
+#: src/php/Settings/General.php:342
+msgid "Turkmen"
+msgstr "Туркменский"
+
+#: src/php/Settings/General.php:341
+msgid "Turkish"
+msgstr "Турецкий"
+
+#: src/php/Settings/General.php:340
+msgid "Thai"
+msgstr "Тайский"
+
+#: src/php/Settings/General.php:339
+msgid "Telugu"
+msgstr "Телугу"
+
+#: src/php/Settings/General.php:338
+msgid "Tatar"
+msgstr "Татарский"
+
+#: src/php/Settings/General.php:337
+msgid "Tamil"
+msgstr "Tamil"
+
+#: src/php/Settings/General.php:336
+msgid "Tajik"
+msgstr "Таджикский"
+
+#: src/php/Settings/General.php:335
+msgid "Tagalog"
+msgstr "Тагальский"
+
+#: src/php/Settings/General.php:334
+msgid "Swedish"
+msgstr "Шведский"
+
+#: src/php/Settings/General.php:333
+msgid "Swahili"
+msgstr "Суахили"
+
+#: src/php/Settings/General.php:332
+msgid "Sundanese"
+msgstr "Сунданский"
+
+#: src/php/Settings/General.php:331
+msgid "Spanish"
+msgstr "Испанский"
+
+#: src/php/Settings/General.php:330
+msgid "Southern Sotho"
+msgstr "Северный сото"
+
+#: src/php/Settings/General.php:329
+msgid "Somali"
+msgstr "Сомалийский"
+
+#: src/php/Settings/General.php:328
+msgid "Slovenian"
+msgstr "Словенский"
+
+#: src/php/Settings/General.php:327
+msgid "Slovak"
+msgstr "Словацкий"
+
+#: src/php/Settings/General.php:326
+msgid "Serbian"
+msgstr "Сербский"
+
+#: src/php/Settings/General.php:325
+msgid "Sinhala"
+msgstr "Сингальский"
+
+#: src/php/Settings/General.php:324
+msgid "Sindhi"
+msgstr "Синдхи"
+
+#: src/php/Settings/General.php:323
+msgid "Shona"
+msgstr "Шона"
+
+#: src/php/Settings/General.php:322
+msgid "Samoan"
+msgstr "Самоанский"
+
+#: src/php/Settings/General.php:321
+msgid "Russian"
+msgstr "Русский"
+
+#: src/php/Settings/General.php:320
+msgid "Romanian"
+msgstr "Румынский"
+
+#: src/php/Settings/General.php:319
+msgid "Punjabi"
+msgstr "Панджаби"
+
+#: src/php/Settings/General.php:318
+msgid "Pashto"
+msgstr "Пушту"
+
+#: src/php/Settings/General.php:317
+msgid "Portuguese"
+msgstr "Португальский"
+
+#: src/php/Settings/General.php:316
+msgid "Polish"
+msgstr "Польский"
+
+#: src/php/Settings/General.php:315
+msgid "Oriya"
+msgstr "Орийский"
+
+#: src/php/Settings/General.php:314
+msgid "Nyanja"
+msgstr "Ньянджа"
+
+#: src/php/Settings/General.php:313
+msgid "Norwegian"
+msgstr "Норвежский"
+
+#: src/php/Settings/General.php:312
+msgid "Nepali"
+msgstr "Непальский"
+
+#: src/php/Settings/General.php:311
+msgid "Mongolian"
+msgstr "Монгольский"
+
+#: src/php/Settings/General.php:310
+msgid "Marathi"
+msgstr "Маратхский"
+
+#: src/php/Settings/General.php:309
+msgid "Maori"
+msgstr "Маори"
+
+#: src/php/Settings/General.php:308
+msgid "Maltese"
+msgstr "Мальтийский"
+
+#: src/php/Settings/General.php:307
+msgid "Malayalam"
+msgstr "Малайяламский"
+
+#: src/php/Settings/General.php:306
+msgid "Malay"
+msgstr "Малайский"
+
+#: src/php/Settings/General.php:305
+msgid "Malagasy"
+msgstr "Малагасийский"
+
+#: src/php/Settings/General.php:304
+msgid "Macedonian"
+msgstr "Македонский"
+
+#: src/php/Settings/General.php:303
+msgid "Luxembourgish"
+msgstr "Люксембургский"
+
+#: src/php/Settings/General.php:302
+msgid "Lithuanian"
+msgstr "Литовский"
+
+#: src/php/Settings/General.php:301
+msgid "Latvian"
+msgstr "Латвийский"
+
+#: src/php/Settings/General.php:300
+msgid "Latin"
+msgstr "Latin"
+
+#: src/php/Settings/General.php:299
+msgid "Lao"
+msgstr "Лаосский"
+
+#: src/php/Settings/General.php:298
+msgid "Kurdish"
+msgstr "Курдский"
+
+#: src/php/Settings/General.php:297
+msgid "Korean"
+msgstr "Корейский"
+
+#: src/php/Settings/General.php:296
+msgid "Kirghiz"
+msgstr "Киргизский"
+
+#: src/php/Settings/General.php:295
+msgid "Kinyarwanda"
+msgstr "Киньяруандский"
+
+#: src/php/Settings/General.php:294
+msgid "Khmer"
+msgstr "Кхмерский"
+
+#: src/php/Settings/General.php:293
+msgid "Kazakh"
+msgstr "Казахский"
+
+#: src/php/Settings/General.php:292
+msgid "Kannada"
+msgstr "Каннада"
+
+#: src/php/Settings/General.php:291
+msgid "Javanese"
+msgstr "Яванский"
+
+#: src/php/Settings/General.php:290
+msgid "Japanese"
+msgstr "Японская"
+
+#: src/php/Settings/General.php:289
+msgid "Italian"
+msgstr "Итальянский"
+
+#: src/php/Settings/General.php:288
+msgid "Irish"
+msgstr "Ирландский"
+
+#: src/php/Settings/General.php:287
+msgid "Indonesian"
+msgstr "Индонезийский"
+
+#: src/php/Settings/General.php:286
+msgid "Igbo"
+msgstr "Игбо"
+
+#: src/php/Settings/General.php:285
+msgid "Icelandic"
+msgstr "Исландский"
+
+#: src/php/Settings/General.php:284
+msgid "Hungarian"
+msgstr "Венгерский"
+
+#: src/php/Settings/General.php:283
+msgid "Hmong"
+msgstr "Хмонг"
+
+#: src/php/Settings/General.php:282
+msgid "Hindi"
+msgstr "Hindi"
+
+#: src/php/Settings/General.php:281
+msgid "Hebrew"
+msgstr "Иврит"
+
+#: src/php/Settings/General.php:280
+msgid "Hawaiian"
+msgstr "Гавайский"
+
+#: src/php/Settings/General.php:279
+msgid "Hausa"
+msgstr "Хауса"
+
+#: src/php/Settings/General.php:278
+msgid "Haitian"
+msgstr "Гаитянский"
+
+#: src/php/Settings/General.php:277
+msgid "Gujarati"
+msgstr "Гуджаратский"
+
+#: src/php/Settings/General.php:276
+msgid "Greek"
+msgstr "Греческий"
+
+#: src/php/Settings/General.php:275
+msgid "German"
+msgstr "Немецкий"
+
+#: src/php/Settings/General.php:274
+msgid "Georgian"
+msgstr "Грузинский"
+
+#: src/php/Settings/General.php:273
+msgid "Galician"
+msgstr "Галисийский"
+
+#: src/php/Settings/General.php:272
+msgid "Gaelic"
+msgstr "Гэльский"
+
+#: src/php/Settings/General.php:271
+msgid "Frisian"
+msgstr "Фризский"
+
+#: src/php/Settings/General.php:270
+msgid "French"
+msgstr "Французский"
+
+#: src/php/Settings/General.php:269
+msgid "Finnish"
+msgstr "Финский"
+
+#: src/php/Settings/General.php:268
+msgid "Persian"
+msgstr "Персидский"
+
+#: src/php/Settings/General.php:267
+msgid "Estonian"
+msgstr "Эстонский"
+
+#: src/php/Settings/General.php:266
+msgid "Esperanto"
+msgstr "Эсперанто"
+
+#: src/php/Settings/General.php:265
+msgid "English"
+msgstr "Английский"
+
+#: src/php/Settings/General.php:264
+msgid "Dutch"
+msgstr "Голландский"
+
+#: src/php/Settings/General.php:263
+msgid "Danish"
+msgstr "Датский"
+
+#: src/php/Settings/General.php:262
+msgid "Czech"
+msgstr "Чешский"
+
+#: src/php/Settings/General.php:261
+msgid "Croatian"
+msgstr "Хорватский"
+
+#: src/php/Settings/General.php:260
+msgid "Corsican"
+msgstr "Корсиканский"
+
+#: src/php/Settings/General.php:259
+msgid "Chinese Traditional"
+msgstr "Китайский традиционный"
+
+#: src/php/Settings/General.php:258
+msgid "Chinese Simplified"
+msgstr "Китайский упрощенный"
+
+#: src/php/Settings/General.php:257
+msgid "Chinese"
+msgstr "Китайский"
+
+#: src/php/Settings/General.php:256
+msgid "Cebuano"
+msgstr "Себуанский"
+
+#: src/php/Settings/General.php:255
+msgid "Catalan"
+msgstr "Каталонский"
+
+#: src/php/Settings/General.php:254
+msgid "Burmese"
+msgstr "Бирманский"
+
+#: src/php/Settings/General.php:253
+msgid "Bosnian"
+msgstr "Боснийский"
+
+#: src/php/Settings/General.php:252
+msgid "Bulgarian"
+msgstr "Болгарский"
+
+#: src/php/Settings/General.php:251
+msgid "Bengali"
+msgstr "Бенгальский"
+
+#: src/php/Settings/General.php:250
+msgid "Belarusian"
+msgstr "Беларусский"
+
+#: src/php/Settings/General.php:249
+msgid "Basque"
+msgstr "Баскский"
+
+#: src/php/Settings/General.php:248
+msgid "Azerbaijani"
+msgstr "Азербайджанский"
+
+#: src/php/Settings/General.php:247
+msgid "Armenian"
+msgstr "Армянский"
+
+#: src/php/Settings/General.php:246
+msgid "Arabic"
+msgstr "Арабский"
+
+#: src/php/Settings/General.php:245
+msgid "Amharic"
+msgstr "Амхарский"
+
+#: src/php/Settings/General.php:244
+msgid "Albanian"
+msgstr "Албанский"
+
+#: src/php/Settings/General.php:243
+msgid "Afrikaans"
+msgstr "Африканский"
+
+#: src/php/Settings/General.php:242
+msgid "--- Auto-Detect ---"
+msgstr "--- Автоопределение ---"
+
+#: src/php/includes/request.php:87
+msgid "Bad hCaptcha signature!"
+msgstr "Неверная подпись hCaptcha!"
+
+#: src/php/Helpers/HCaptcha.php:303
+msgid "General settings page"
+msgstr "Страница общих настроек"
+
+#: src/php/CF7/Admin.php:228
+msgid "Insert Tag"
+msgstr "Вставить тег"
+
+#: src/php/CF7/Admin.php:203
+msgid "Class attribute"
+msgstr "Атрибут class"
+
+#: src/php/CF7/Admin.php:190
+msgid "Id attribute"
+msgstr "Атрибут id"
+
+#: src/php/CF7/Admin.php:177
+msgid "Generate a form-tag for a hCaptcha field."
+msgstr "Создайте тег формы для поля hCaptcha."
+
+#: src/php/Affiliates/Register.php:138
+msgid "ERROR"
+msgstr "ОШИБКА"
+
+#. translators: 1: Theme name.
+#: src/php/Settings/Integrations.php:1006
+msgid "%s theme is activated."
+msgstr "Тема %s активирована."
+
+#. translators: 1: Theme name.
+#: src/php/Settings/Integrations.php:997
+msgid "Error activating %s theme."
+msgstr "Ошибка при активации темы %s."
+
+#. translators: 1: Theme name.
+#: src/php/Settings/Integrations.php:864
+msgid "Deactivate %s theme?"
+msgstr "Деактивировать тему %s?"
+
+#. translators: 1: Theme name.
+#: src/php/Settings/Integrations.php:862
+msgid "Activate %s theme?"
+msgstr "Активировать тему %s?"
+
+#: src/php/Settings/Integrations.php:280 src/php/Settings/Integrations.php:372
+#: src/php/Settings/Integrations.php:590
+msgid "Form Embed"
+msgstr "Вставка в форму"
+
+#: src/php/Settings/Integrations.php:279 src/php/Settings/Integrations.php:371
+#: src/php/Settings/Integrations.php:589
+msgid "Form Auto-Add"
+msgstr "Авто-добавление в форму"
+
+#: src/php/Settings/General.php:222
+msgid "Auto"
+msgstr "Авто"
+
+#: src/php/NF/NF.php:178
+msgid "Only one hCaptcha field allowed."
+msgstr "Разрешено только одно поле hCaptcha."
+
+#: src/php/GravityForms/Field.php:277
+msgid "Only one hCaptcha field can be added to the form."
+msgstr "В форму можно добавить только одно поле hCaptcha."
+
+#: src/php/GravityForms/Field.php:138
+msgid "hCaptcha settings must be modified on the hCaptcha plugin General settings page."
+msgstr "Настройки hCaptcha должны быть изменены на странице общих настроек плагина hCaptcha."
+
+#: src/php/GravityForms/Field.php:133
+msgid "Adds a hCaptcha field to your form to help protect your website from spam and bot abuse."
+msgstr "Добавляет поле hCaptcha в вашу форму, чтобы помочь защитить ваш веб-сайт от спама и злоупотребления ботами."
+
+#: src/php/Admin/Notifications.php:538
+msgid "Error removing dismissed notifications."
+msgstr "Ошибка удаления отклоненных уведомлений."
+
+#: src/php/Admin/Notifications.php:489
+msgid "Error dismissing notification."
+msgstr "Ошибка отклонения уведомления."
+
+#: src/php/Admin/Notifications.php:165
+msgid "Read post"
+msgstr "Читать запись"
+
+#: src/php/Admin/Notifications.php:162
+msgid "hCaptcha Named a Technology Leader in Bot Management: 2023 SPARK Matrix™"
+msgstr "hCaptcha отмечена как Технологический Лидер в Bot Management: 2023 SPARK Matrix™"
+
+#: src/php/Admin/Notifications.php:161
+msgid "hCaptcha's Leadership"
+msgstr "Лидерство hCaptcha"
+
+#: src/php/includes/request.php:141
+msgid "Cannot communicate with hCaptcha server."
+msgstr "Ошибка при взаимодействии с сервером hCaptcha"
+
+#: src/php/Settings/General.php:747
+msgid "Please complete hCaptcha and check the site config."
+msgstr "Пожалуйста, заполните hCaptcha и проверьте конфигурацию сайта."
+
+#: src/php/Settings/General.php:746
+msgid "Credentials changed."
+msgstr "Данные доступа изменены."
+
+#: src/php/Settings/General.php:199
+msgid "Active hCaptcha to Check Site Config"
+msgstr "Активная hCaptcha для проверки конфигурации сайта"
+
+#: src/php/Settings/Integrations.php:554
+msgid "Forgot Password Form"
+msgstr "Форма забытого пароля"
+
+#: src/php/Settings/Integrations.php:469
+msgid "Protection Form"
+msgstr "Форма защиты"
+
+#: src/php/Settings/Integrations.php:396
+msgid "Kadence Advanced Form"
+msgstr "Продвинутая форма Kadence"
+
+#. translators: 1: link to the General setting page
+#: src/php/Helpers/HCaptcha.php:299
+msgid "When hCaptcha plugin is active and integration is on, hCaptcha settings must be modified on the %1$s."
+msgstr "Когда hCaptcha плагин активирован и интеграция включена, hCaptcha установки должны быть модифицированы в %1$s."
+
+#: src/php/Helpers/HCaptcha.php:295
+msgid "hCaptcha plugin is active"
+msgstr "hCaptcha плагин активен"
+
+#: src/php/Settings/General.php:212
+msgid "Reset"
+msgstr "Сбросить"
+
+#: src/php/Settings/General.php:210
+msgid "Reset Notifications"
+msgstr "Сбросить уведомления"
+
+#: src/php/Admin/Notifications.php:374
+msgid "Notifications"
+msgstr "Уведомления"
+
+#: src/php/Admin/Notifications.php:157
+msgid "Try Pro"
+msgstr "Попробовать Pro"
+
+#: src/php/Admin/Notifications.php:152
+msgid "Start a free trial in your dashboard"
+msgstr "Начните бесплатный пробный период в вашей панели управления"
+
+#: src/php/Admin/Notifications.php:147
+msgid "hCaptcha Pro"
+msgstr "hCaptcha Pro"
+
+#. translators: 1: hCaptcha Pro link, 2: dashboard link.
+#: src/php/Admin/Notifications.php:143
+msgid "Want low friction and custom themes? %1$s is for you. %2$s, no credit card required."
+msgstr "Хотите минимальное взаимодействие и пользовательские темы? %1$s для вас. %2$s, кредитная карта не требуется."
+
+#: src/php/Admin/Notifications.php:140
+msgid "Try Pro for free"
+msgstr "Попробуйте Pro бесплатно"
+
+#: src/php/Admin/Notifications.php:136
+msgid "Get site keys"
+msgstr "Получить ключи сайта"
+
+#: src/php/Admin/Notifications.php:131
+msgid "here"
+msgstr "здесь"
+
+#. translators: 1: hCaptcha link, 2: register link.
+#: src/php/Admin/Notifications.php:122
+msgid "To use %1$s, please register %2$s to get your site and secret keys."
+msgstr "Чтобы использовать %1$s, пожалуйста, зарегистрируйтесь %2$s, чтобы получить свой ключ сайта и секретный ключ."
+
+#: src/php/Admin/Notifications.php:119
+msgid "Get your hCaptcha site keys"
+msgstr "Получить ключи hCaptcha для сайта"
+
+#: src/php/Settings/Integrations.php:477
+msgid "Recover Password Form"
+msgstr "Форма Recover Password"
+
+#: src/php/Settings/General.php:893
+msgid "Site config is valid."
+msgstr "Конфигурация сайта верна."
+
+#: src/php/Settings/General.php:965
+msgid "Site configuration error"
+msgstr "Ошибка конфигурации сайта"
+
+#: src/php/Settings/General.php:820
+msgid "hCaptcha is in invisible mode."
+msgstr "hCaptcha находится в невидимом режиме."
+
+#: src/php/Settings/General.php:206
+msgid "Check"
+msgstr "Проверить"
+
+#: src/php/Settings/General.php:204
+msgid "Check Site Config"
+msgstr "Проверить конфигурацию сайта"
+
+#: src/php/Settings/SystemInfo.php:116
+msgid "Copy system info to clipboard"
+msgstr "Копировать системную информацию в буфер обмена"
+
+#: src/php/Settings/SystemInfo.php:91
+msgid "System info copied to the clipboard."
+msgstr "Системная информация скопирована в буфер обмена."
+
+#: src/php/Settings/SystemInfo.php:46
+msgid "System Info"
+msgstr "Система"
+
+#: src/php/Settings/Integrations.php:598
+msgid "Subscribe Form"
+msgstr "Форма подписки"
+
+#: src/php/Settings/Integrations.php:290
+msgid "Divi Email Optin Form"
+msgstr "Форма Divi Email Optin"
+
+#: src/php/Settings/Integrations.php:208
+msgid "Back In Stock Notifier Form"
+msgstr "Форма Back In Stock Notifier"
+
+#. translators: 1: Plugin name.
+#: src/php/Settings/Integrations.php:938
+msgid "Error activating %s plugin."
+msgstr "Ошибка при активации плагина %s."
+
+#. translators: 1: Plugin name.
+#: src/php/Settings/Integrations.php:964
+msgid "%s plugin is deactivated."
+msgstr "Плагин %s был деактивирован."
+
+#. translators: 1: Plugin name.
+#: src/php/Settings/Integrations.php:948 src/php/Settings/Integrations.php:1015
+msgid "%s plugin is activated."
+msgid_plural "%s plugins are activated."
+msgstr[0] "Плагин %s активирован."
+msgstr[1] ""
+msgstr[2] ""
+
+#: src/php/Admin/Notifications.php:483 src/php/Admin/Notifications.php:534
+#: src/php/Settings/PluginSettingsBase.php:295
+msgid "You are not allowed to perform this action."
+msgstr "Вам не разрешено выполнять это действие."
+
+#: src/php/Admin/Notifications.php:478 src/php/Admin/Notifications.php:529
+#: src/php/Settings/PluginSettingsBase.php:290
+msgid "Your session has expired. Please reload the page."
+msgstr "Ваша сессия истекла. Пожалуйста, перегрузите страницу."
+
+#. translators: 1: Plugin name.
+#: src/php/Settings/Integrations.php:858
+msgid "Deactivate %s plugin?"
+msgstr "Деактивировать плагин %s?"
+
+#. translators: 1: Plugin name.
+#: src/php/Settings/Integrations.php:856
+msgid "Activate %s plugin?"
+msgstr "Активировать плагин %s?"
+
+#: src/php/Settings/Integrations.php:790
+msgid "You can activate and deactivate a plugin by clicking on its logo."
+msgstr "Вы можете активировать и деактивировать плагин по клику на его логотип."
+
+#: src/php/Settings/Integrations.php:395
+msgid "Kadence Form"
+msgstr "Форма Kadence"
+
+#: src/php/Settings/Integrations.php:178
+msgid "ACF Extended Form"
+msgstr "Форма ACF Extended"
+
+#: src/php/Settings/General.php:545
+msgid "Delay time for loading the hCaptcha API script. Any negative value will prevent the API script from loading until user interaction: mouseenter, click, scroll or touch. This significantly improves Google Pagespeed Insights score."
+msgstr "Время задержки загрузки API-скрипта hCaptcha. Любое отрицательное значение не позволит API-скрипту загрузиться до момента взаимодействия с пользователем: mouseenter, click, scroll или touch. Это значительно улучшает показатели Google Pagespeed Insights."
+
+#: src/php/Settings/General.php:539
+msgid "Delay showing hCaptcha, ms"
+msgstr "Задержка при отображении hCaptcha, мс"
+
+#: src/php/Settings/General.php:536
+msgid "Time interval in minutes when failed login attempts are counted."
+msgstr "Интервал времени в минутах, в течение которого ведется подсчет неудачных попыток входа в систему."
+
+#: src/php/Settings/General.php:531
+msgid "Failed login attempts interval, min"
+msgstr "Интервал неудачных попыток входа, мин"
+
+#: src/php/Settings/General.php:528
+msgid "Maximum number of failed login attempts before showing hCaptcha."
+msgstr "Максимальное количество неудачных попыток входа в систему перед показом hCaptcha."
+
+#: src/php/Settings/General.php:523
+msgid "Login attempts before hCaptcha"
+msgstr "Попытки входа в систему до появления hCaptcha"
+
+#: src/php/Settings/Integrations.php:201
+msgid "Avada Form"
+msgstr "Форма Avada"
+
+#: src/php/Settings/Integrations.php:298
+msgid "Button"
+msgstr "Кнопка"
+
+#: src/php/Settings/Integrations.php:170
+msgid "Post/Page Password Form"
+msgstr "Форма пароля поста/страницы"
+
+#: src/php/Quform/Quform.php:112
+msgid "Please enable JavaScript to submit this form."
+msgstr "Пожалуйста, включите JavaScript для отправки этой формы."
+
+#: src/php/includes/request.php:114 src/php/includes/request.php:355
+msgid "hCaptcha error:"
+msgid_plural "hCaptcha errors:"
+msgstr[0] "Ошибка hCaptcha:"
+msgstr[1] "Ошибки hCaptcha:"
+msgstr[2] "Ошибки hCaptcha:"
+
+#: src/php/includes/request.php:86
+msgid "Bad hCaptcha nonce!"
+msgstr "Неправильный код hCaptcha nonce!"
+
+#: src/php/includes/request.php:82
+msgid "The sitekey is not registered with the provided secret."
+msgstr "Ключ сайта не зарегистрирован с предоставленным секретом."
+
+#: src/php/includes/request.php:81
+msgid "You have used a testing sitekey but have not used its matching secret."
+msgstr "Вы использовали тестовый ключ сайта, но не использовали соответствующий ему секрет."
+
+#: src/php/includes/request.php:80
+msgid "The response parameter has already been checked, or has another issue."
+msgstr "Параметр ответа уже был проверен или имеет другую проблему."
+
+#: src/php/includes/request.php:79
+msgid "The request is invalid or malformed."
+msgstr "Запрос недействителен или неправильно сформирован."
+
+#: src/php/includes/request.php:78
+msgid "The response parameter (verification token) is invalid or malformed."
+msgstr "Параметр ответа (токен проверки) недействителен или неправильно сформирован."
+
+#: src/php/includes/request.php:77
+msgid "The response parameter (verification token) is missing."
+msgstr "Отсутствует параметр ответа (токен проверки)."
+
+#: src/php/includes/request.php:76
+msgid "Your secret key is invalid or malformed."
+msgstr "Ваш секретный ключ недействителен или неправильно сформирован."
+
+#: src/php/includes/request.php:75
+msgid "Your secret key is missing."
+msgstr "Ваш секретный ключ отсутствует."
+
+#: src/php/DownloadManager/DownloadManager.php:105
+msgid "hCaptcha error"
+msgstr "Ошибка hCaptcha"
+
+#. translators: 1: plugin version.
+#: src/php/Settings/PluginSettingsBase.php:275
+msgid "Version %s"
+msgstr "Версия %s"
+
+#. translators: 1: plugin name, 2: wp.org review link with stars, 3: wp.org
+#. review link with text.
+#: src/php/Admin/Notifications.php:172
+#: src/php/Settings/PluginSettingsBase.php:240
+msgid "Please rate %1$s %2$s on %3$s. Thank you!"
+msgstr "Пожалуйста, оцените %1$s %2$s на %3$s. Спасибо!"
+
+#: src/php/Settings/Integrations.php:815
+msgid "Active plugins and themes"
+msgstr "Активные плагины и темы"
+
+#: src/php/Settings/Integrations.php:809
+msgid "request an integration"
+msgstr "запросить интеграцию"
+
+#: src/php/Settings/Integrations.php:804
+msgid "shortcode"
+msgstr "шорткод"
+
+#. translators: 1: hCaptcha shortcode doc link, 2: integration doc link.
+#: src/php/Settings/Integrations.php:800
+msgid "Don't see your plugin here? Use the `[hcaptcha]` %1$s or %2$s."
+msgstr "Не видите здесь своего плагина? Используйте `[hcaptcha]` %1$s или %2$s."
+
+#: src/php/Settings/Integrations.php:787
+msgid "Manage integrations with popular plugins such as Contact Form 7, WPForms, Gravity Forms, and more."
+msgstr "Управление интеграцией с популярными плагинами, такими как Contact Form 7, WPForms, Gravity Forms и др."
+
+#: src/php/Settings/Integrations.php:776
+msgid "Inactive plugins and themes"
+msgstr "Неактивные плагины и темы"
+
+#: src/php/Settings/Integrations.php:574
+msgid "Create List Form"
+msgstr "Форма Create List"
+
+#: src/php/Settings/Integrations.php:566
+msgid "Order Tracking Form"
+msgstr "Форма Order Tracking"
+
+#: src/php/Settings/Integrations.php:306 src/php/Settings/Integrations.php:461
+#: src/php/Settings/Integrations.php:563
+msgid "Checkout Form"
+msgstr "Форма Checkout"
+
+#: src/php/Settings/Integrations.php:227 src/php/Settings/Integrations.php:252
+#: src/php/Settings/Integrations.php:387
+msgid "Contact Form"
+msgstr "Форма Contact"
+
+#: src/php/Settings/Integrations.php:291
+msgid "Divi Login Form"
+msgstr "Форма Divi Login"
+
+#: src/php/Settings/Integrations.php:289
+msgid "Divi Contact Form"
+msgstr "Форма Divi Contact"
+
+#: src/php/Settings/Integrations.php:288
+msgid "Divi Comment Form"
+msgstr "Форма Divi Comment"
+
+#: src/php/Settings/Integrations.php:193 src/php/Settings/Integrations.php:236
+#: src/php/Settings/Integrations.php:262 src/php/Settings/Integrations.php:317
+#: src/php/Settings/Integrations.php:333 src/php/Settings/Integrations.php:340
+#: src/php/Settings/Integrations.php:348 src/php/Settings/Integrations.php:355
+#: src/php/Settings/Integrations.php:363 src/php/Settings/Integrations.php:379
+#: src/php/Settings/Integrations.php:422 src/php/Settings/Integrations.php:430
+#: src/php/Settings/Integrations.php:446 src/php/Settings/Integrations.php:453
+#: src/php/Settings/Integrations.php:485 src/php/Settings/Integrations.php:493
+#: src/php/Settings/Integrations.php:500 src/php/Settings/Integrations.php:507
+#: src/php/Settings/Integrations.php:515 src/php/Settings/Integrations.php:522
+#: src/php/Settings/Integrations.php:529 src/php/Settings/Integrations.php:613
+msgid "Form"
+msgstr "Форма"
+
+#: src/php/Settings/Integrations.php:244
+msgid "Create Group Form"
+msgstr "Форма Create Group"
+
+#: src/php/Settings/Integrations.php:219 src/php/Settings/Integrations.php:606
+msgid "Reply Form"
+msgstr "Форма Reply"
+
+#: src/php/Settings/Integrations.php:217 src/php/Settings/Integrations.php:605
+msgid "New Topic Form"
+msgstr "Форма New Topic"
+
+#: src/php/Settings/Integrations.php:171 src/php/Settings/Integrations.php:218
+#: src/php/Settings/Integrations.php:245 src/php/Settings/Integrations.php:255
+#: src/php/Settings/Integrations.php:271 src/php/Settings/Integrations.php:309
+#: src/php/Settings/Integrations.php:406 src/php/Settings/Integrations.php:414
+#: src/php/Settings/Integrations.php:439 src/php/Settings/Integrations.php:478
+#: src/php/Settings/Integrations.php:538 src/php/Settings/Integrations.php:547
+#: src/php/Settings/Integrations.php:556 src/php/Settings/Integrations.php:567
+msgid "Register Form"
+msgstr "Форма Register"
+
+#: src/php/Settings/Integrations.php:169 src/php/Settings/Integrations.php:216
+#: src/php/Settings/Integrations.php:254 src/php/Settings/Integrations.php:270
+#: src/php/Settings/Integrations.php:308 src/php/Settings/Integrations.php:405
+#: src/php/Settings/Integrations.php:537 src/php/Settings/Integrations.php:546
+#: src/php/Settings/Integrations.php:565
+msgid "Lost Password Form"
+msgstr "Форма Lost Password"
+
+#: src/php/Settings/Integrations.php:168 src/php/Settings/Integrations.php:215
+#: src/php/Settings/Integrations.php:228 src/php/Settings/Integrations.php:253
+#: src/php/Settings/Integrations.php:269 src/php/Settings/Integrations.php:307
+#: src/php/Settings/Integrations.php:404 src/php/Settings/Integrations.php:413
+#: src/php/Settings/Integrations.php:438 src/php/Settings/Integrations.php:462
+#: src/php/Settings/Integrations.php:476 src/php/Settings/Integrations.php:536
+#: src/php/Settings/Integrations.php:545 src/php/Settings/Integrations.php:555
+#: src/php/Settings/Integrations.php:564 src/php/Settings/Integrations.php:582
+msgid "Login Form"
+msgstr "Форма Login"
+
+#: src/php/Settings/Integrations.php:167 src/php/Settings/Integrations.php:597
+msgid "Comment Form"
+msgstr "Форма Comment"
+
+#: src/php/Settings/Integrations.php:105
+msgid "Integrations"
+msgstr "Интеграции"
+
+#: src/php/Settings/General.php:650
+msgid "Other"
+msgstr "Прочее"
+
+#: src/php/Settings/General.php:644 src/php/Settings/ListPageBase.php:419
+msgid "Custom"
+msgstr "Кастомизация"
+
+#: src/php/Settings/General.php:641
+msgid "Appearance"
+msgstr "Внешний вид"
+
+#: src/php/Settings/General.php:638
+msgid "Keys"
+msgstr "Ключи"
+
+#: src/php/Settings/General.php:514
+msgid "On multisite, use same settings for all sites of the network."
+msgstr "При многосайтовости используйте одинаковые настройки для всех сайтов сети."
+
+#: src/php/Settings/General.php:512
+msgid "Use network-wide settings"
+msgstr "Использовать единые настройки по мультисайту"
+
+#: src/php/Settings/General.php:520
+msgid "Do not show hCaptcha for listed IP addresses. Please specify one IP address per line."
+msgstr "Не показывать hCaptcha для перечисленных IP-адресов. Пожалуйста, указывайте по одному IP-адресу в строке."
+
+#: src/php/Settings/General.php:517
+msgid "Whitelisted IPs"
+msgstr "IP-адреса, включенные в белый список"
+
+#: src/php/Settings/General.php:506
+msgid "Use if including both hCaptcha and reCAPTCHA on the same page."
+msgstr "Используется, если на одной странице присутствуют и hCaptcha, и reCAPTCHA."
+
+#: src/php/Settings/General.php:504
+msgid "Disable reCAPTCHA Compatibility"
+msgstr "Отключить совместимость с reCAPTCHA"
+
+#: src/php/Settings/General.php:498
+msgid "Do not show hCaptcha to logged-in users."
+msgstr "Не показывать hCaptcha вошедшим в систему пользователям."
+
+#: src/php/Settings/General.php:492
+msgid "Other Settings"
+msgstr "Прочие настройки"
+
+#: src/php/Settings/General.php:437
+msgid "parameters"
+msgstr "параметры"
+
+#. translators: 1: hCaptcha render params doc link.
+#: src/php/Settings/General.php:434
+msgid "hCaptcha render %s (optional). Must be a valid JSON."
+msgstr "hCaptcha %s отображения (необязательно). Должен быть корректным JSON."
+
+#: src/php/Settings/General.php:429
+msgid "Config Params"
+msgstr "Параметры конфигурации"
+
+#: src/php/Settings/General.php:411 src/php/Settings/General.php:647
+msgid "Enterprise"
+msgstr "Предприятие"
+
+#: src/php/Settings/General.php:407
+msgid "Pro"
+msgstr "Pro"
+
+#. translators: 1: hCaptcha Pro link, 2: hCaptcha Enterprise link.
+#: src/php/Settings/General.php:404
+msgid "Note: only works on hCaptcha %1$s and %2$s site keys."
+msgstr "Примечание: работает только с ключами сайта hCaptcha %1$s и %2$s."
+
+#: src/php/Settings/General.php:400
+msgid "Enable Custom Themes"
+msgstr "Разрешить кастомные темы"
+
+#: src/php/Settings/General.php:396
+msgid "Custom Themes"
+msgstr "Кастомные темы"
+
+#: src/php/Settings/General.php:372
+msgid "Select live or test mode. In test mode, predefined keys are used."
+msgstr "Выберите режим реального времени или тестовый режим. В тестовом режиме используются предопределенные клавиши."
+
+#: src/php/Settings/General.php:360
+msgid "Mode"
+msgstr "Режим"
+
+#: src/php/Settings/General.php:354
+msgid "By default, hCaptcha will automatically detect the user's locale and localize widgets accordingly."
+msgstr "По умолчанию hCaptcha автоматически определяет локаль пользователя и соответствующим образом локализует виджеты."
+
+#: src/php/Settings/General.php:238
+msgid "Language"
+msgstr "Язык"
+
+#: src/php/Settings/General.php:235
+msgid "Select hCaptcha size."
+msgstr "Выберите размер hCaptcha."
+
+#: src/php/Settings/General.php:227
+msgid "Size"
+msgstr "Размер"
+
+#: src/php/Settings/General.php:224
+msgid "Select hCaptcha theme."
+msgstr "Выберите тему hCaptcha."
+
+#: src/php/Settings/General.php:216
+msgid "Theme"
+msgstr "Тема"
+
+#: src/php/Settings/General.php:194
+msgid "Secret Key"
+msgstr "Секретный ключ"
+
+#: src/php/Settings/General.php:187
+msgid "Site Key"
+msgstr "Ключ сайта"
+
+#: src/php/Settings/General.php:135
+msgid "General"
+msgstr "Общие"
+
+#. Description of the plugin
+#: hcaptcha.php
+msgid "hCaptcha keeps out bots and spam while putting privacy first. It is a drop-in replacement for reCAPTCHA."
+msgstr "hCaptcha защищает от ботов и спама, ставя на первое место конфиденциальность. Она является полноценной заменой reCAPTCHA."
+
+#: src/php/ElementorPro/HCaptchaHandler.php:201
+msgid "To use hCaptcha, you need to add the Site and Secret keys."
+msgstr "Чтобы использовать hCaptcha, вам нужно добавить ключ API и Секретный ключ."
+
+#: src/php/Settings/General.php:233
+msgid "Invisible"
+msgstr "Невидимый"
+
+#: src/php/Settings/General.php:496
+msgid "Turn Off When Logged In"
+msgstr "Отключить для вошедших пользователей"
+
+#: src/php/WP/Comment.php:159
+msgid "Invalid Captcha"
+msgstr "Неверная капча"
+
+#: src/php/Settings/PluginSettingsBase.php:150
+msgid "Settings"
+msgstr "Настройки"
+
+#: src/php/Kadence/AdvancedForm.php:142 src/php/Kadence/Form.php:115
+msgid "hCaptcha Failed"
+msgstr "Ошибка капчи"
+
+#: src/php/includes/request.php:84 src/php/Settings/General.php:768
+msgid "Please complete the hCaptcha."
+msgstr "Пожалуйста, заполните капчу."
+
+#: src/php/Settings/General.php:232
+msgid "Compact"
+msgstr "Компактный"
+
+#: src/php/Settings/General.php:231
+msgid "Normal"
+msgstr "Обычный"
+
+#: src/php/Settings/General.php:221
+msgid "Dark"
+msgstr "Тёмная"
+
+#: src/php/Settings/General.php:220
+msgid "Light"
+msgstr "Светлая"
+
+#: src/php/Settings/PluginSettingsBase.php:141
+msgid "hCaptcha Settings"
+msgstr "Настройки hCaptcha"
+
+#: src/php/includes/request.php:85
+msgid "The hCaptcha is invalid."
+msgstr "Неверная капча."
+
+#. Author of the plugin
+#: hcaptcha.php src/php/Admin/Notifications.php:126 src/php/CF7/Admin.php:160
+#: src/php/ElementorPro/HCaptchaHandler.php:394 src/php/NF/Field.php:76
+#: src/php/Settings/PluginSettingsBase.php:55 src/php/UM/Base.php:148
+#: src/php/UM/Base.php:151
+msgid "hCaptcha"
+msgstr "hCaptcha"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: hcaptcha.php
+msgid "https://www.hcaptcha.com/"
+msgstr "https://hcaptcha.com/"

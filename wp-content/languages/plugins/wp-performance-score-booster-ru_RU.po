@@ -1,0 +1,121 @@
+# Translation of Plugins - WP Performance Score Booster – Optimize Speed, Enable Cache &amp; Page Preload - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - WP Performance Score Booster – Optimize Speed, Enable Cache &amp; Page Preload - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-04-10 09:17:25+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.0-alpha.11\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - WP Performance Score Booster – Optimize Speed, Enable Cache &amp; Page Preload - Stable (latest release)\n"
+
+#: admin-page.php:253
+msgid "Let's connect on Twitter: @dipakcgajjar"
+msgstr "Давайте общаться в Твиттере: @dipakcgajjar"
+
+#: admin-page.php:252
+msgid "Order Speed Optimization Service"
+msgstr "Заказать услугу по оптимизации скорости"
+
+#: admin-page.php:250
+msgid "Get FREE support on WordPress"
+msgstr "Получите БЕСПЛАТНУЮ поддержку WordPress"
+
+#: admin-page.php:206
+msgid "Page Preload <em>(preload a page right before a user clicks on a link)</em>"
+msgstr "Предварительная загрузка страницы <em>(предварительная загрузка страницы непосредственно перед тем, как пользователь щелкнет ссылку)</em>"
+
+#: admin-page.php:193
+msgid "Leverage Browser Caching <i>(expires headers, for better cache control)</i>"
+msgstr "Использование кэширования браузера <i>(expires headers, для лучшего контроля кэша)</i>"
+
+#: admin-page.php:98
+msgid "<strong>WP Performance Score Booster - Update applied successfully!</strong>"
+msgstr "<strong>WP Performance Score Booster - Обновление применено успешно!</strong>"
+
+#: admin-page.php:52
+msgid "Optimize More!"
+msgstr "Оптимизируйте больше!"
+
+#: admin-page.php:32
+msgid "Settings"
+msgstr "Настройки"
+
+#. Description of the plugin
+msgid "Makes website faster, speeds up page load time, and instantly improves website performance scores in services like GTmetrix, Pingdom, YSlow, and PageSpeed."
+msgstr "Делает сайт быстрее, ускоряет время загрузки страниц и мгновенно улучшает показатели производительности сайта в таких сервисах, как GTmetrix, Pingdom, YSlow и PageSpeed."
+
+#: admin-page.php:235
+msgid "Remove WordPress Emoji scripts"
+msgstr "Удалить скрипты Emoji в WordPress"
+
+#: admin-page.php:223
+msgid "Disable Heartbeat API completely"
+msgstr "Полностью отключить API Heartbeat"
+
+#: admin-page.php:212
+msgid "More settings <i>(optional)</i>"
+msgstr "Дополнительные настройки <i>(необязательно)</i>"
+
+#: admin-page.php:130
+msgid "<strong>Settings Saved.</strong>"
+msgstr "<strong>Настройки сохранены.</strong>"
+
+#: admin-page.php:248
+msgid "Donate and support this plugin"
+msgstr "Пожертвуйте и поддержите этот плагин"
+
+#. Author URI of the plugin
+msgid "https://dipakgajjar.com"
+msgstr "https://dipakgajjar.com"
+
+#. Author of the plugin
+msgid "Dipak C. Gajjar"
+msgstr "Dipak C. Gajjar"
+
+#. Plugin URI of the plugin
+msgid "https://github.com/dipakcg/wp-performance-score-booster"
+msgstr "https://github.com/dipakcg/wp-performance-score-booster"
+
+#. Plugin Name of the plugin
+#: admin-page.php:5 admin-page.php:14
+msgid "WP Performance Score Booster"
+msgstr "WP Performance Score Booster"
+
+#: admin-page.php:254
+msgid "Version:"
+msgstr "Версия:"
+
+#: admin-page.php:251
+msgid "Get my other plugins"
+msgstr "Получите другие мои плагины"
+
+#: admin-page.php:249
+msgid "Rate this plugin on WordPress"
+msgstr "Оцените этот плагин на WordPress"
+
+#: admin-page.php:240
+msgid "Save Changes"
+msgstr "Сохранить изменения"
+
+#: admin-page.php:178
+msgid "Your web server does not support GZIP compression. Contact your hosting provider to enable it."
+msgstr "Ваш веб-сервер не поддерживает сжатие GZIP. Свяжитесь с вашим хостинг-провайдером, чтобы включить его."
+
+#: admin-page.php:164 admin-page.php:177
+msgid "Enable GZIP compression <i>(compress text, html, javascript, css, xml and so on)</i>"
+msgstr "Включить GZIP-сжатие <i>(сжатие текста, html, javascript, css, xml и так далее)</i>"
+
+#: admin-page.php:149
+msgid "Remove query strings from static content"
+msgstr "Удалить строки запроса из статического содержимого"
+
+#: admin-page.php:77
+msgid "You do not have sufficient permissions to access this page."
+msgstr "У вас недостаточно полномочий для доступа к этой странице."
+
+#: admin-page.php:5
+msgid "WP Performance Score Booster Settings"
+msgstr "Настройки WP Performance Score Booster"

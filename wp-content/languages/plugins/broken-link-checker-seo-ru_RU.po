@@ -1,0 +1,803 @@
+# Translation of Plugins - Broken Link Checker by AIOSEO – Easily Fix/Monitor Internal and External links - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Broken Link Checker by AIOSEO – Easily Fix/Monitor Internal and External links - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-07-21 13:16:35+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.0-beta.2\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - Broken Link Checker by AIOSEO – Easily Fix/Monitor Internal and External links - Stable (latest release)\n"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/aioseo-broken-link-checker.php:427
+msgid "Select which Post Types you want to enable %1$s for."
+msgstr "Выберите типы записей, для которых хотите включить %1$s."
+
+#. Plugin Name of the plugin
+msgid "Broken Link Checker for SEO"
+msgstr "Broken Link Checker для SEO"
+
+#. Plugin URI of the plugin
+msgid "https://aioseo.com/broken-link-checker"
+msgstr "https://aioseo.com/broken-link-checker"
+
+#. Description of the plugin
+msgid "Monitor and test all internal and external links on your site for broken links. By AIOSEO, the original SEO plugin for WordPress."
+msgstr "Контроль и тестирование всех внутренних и внешних ссылок на вашем сайте. Оригинальный плагин SEO для WordPress от AIOSEO."
+
+#. Author of the plugin
+msgid "All in One SEO Team"
+msgstr "Команда All in One SEO"
+
+#. Author URI of the plugin
+msgid "https://aioseo.com"
+msgstr "https://aioseo.com"
+
+#: app/Admin/Admin.php:110 app/Admin/Admin.php:111
+#: languages/aioseo-broken-link-checker.php:108
+msgid "Broken Links"
+msgstr "Неработающие ссылки"
+
+#: app/Admin/Admin.php:144 app/Admin/Admin.php:145
+#: languages/aioseo-broken-link-checker.php:433
+msgid "SEO Settings"
+msgstr "Настройки SEO"
+
+#: app/Admin/Admin.php:155 app/Admin/Admin.php:156
+#: languages/aioseo-broken-link-checker.php:41
+msgid "About Us"
+msgstr "О разработчиках"
+
+#. Translators: This is an action link users can click to open a feature
+#. request.
+#: app/Admin/Admin.php:286
+msgid "Suggest a Feature"
+msgstr "Предложить функцию"
+
+#. Translators: This is an action link users can click to open our support.
+#: app/Admin/Admin.php:307
+msgid "Support"
+msgstr "Поддержка"
+
+#. Translators: This is an action link users can click to open our
+#. documentation page.
+#: app/Admin/Admin.php:312
+msgid "Documentation"
+msgstr "Документацию к плагину"
+
+#: app/Api/Plugins.php:27
+msgid "Installation failed. Please check permissions and try again."
+msgstr "Не удалось выполнить установку. Проверьте разрешения и попробуйте снова."
+
+#: app/Api/Plugins.php:82
+msgid "Deactivation failed. Please check permissions and try again."
+msgstr "Не удалось выполнить деактивацию. Проверьте разрешения и попробуйте снова."
+
+#: app/BrokenLinkChecker.php:254
+msgid "Plugin is missing required dependencies. Please contact support for more information."
+msgstr "В плагине отсутствуют необходимые зависимости. Свяжитесь со службой поддержки для получения дополнительной информации."
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag, 3 -
+#. Opening HTML link tag, 4 - Closing HTML link tag.
+#: app/init/notices.php:23
+msgid "Your site is running an %1$sinsecure version%2$s of PHP that is no longer supported. Please contact your web hosting provider to update your PHP version or switch to a %3$srecommended WordPress hosting company%4$s."
+msgstr "Данный сайт работает на %1$sненадежной версии%2$s PHP, которая больше не поддерживается. Обратитесь к поставщику услуг хостинга, чтобы обновить версию PHP, или переходите на %3$sрекомендованный хостинг WordPress%4$s."
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag, 3 - The
+#. short plugin name ("AIOSEO"), 4 - Opening HTML link tag, 5 - Closing HTML
+#. link tag.
+#: app/init/notices.php:44
+msgid "%1$sNote:%2$s %3$s plugin is disabled on your site until you fix the issue. %4$sRead more for additional information.%5$s"
+msgstr "%1$sПримечание:%2$s плагин %3$s отключен на данном сайте, пока не будет исправлена проблема. %4$sПодробности здесь.%5$s"
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag, 3 - The
+#. plugin name ("All in One SEO").
+#: app/init/notices.php:155
+msgid "Your site is running an %1$sinsecure version%2$s of WordPress that is no longer supported. Please update your site to the latest version of WordPress in order to continue using %3$s."
+msgstr "На вашем сайте установлена %1$sнебезопасная версия%2$s WordPress, которая больше не поддерживается. Пожалуйста, обновитесь до последней версии WordPress, чтобы продолжать использовать %3$s."
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag, 3 - The
+#. short plugin name ("AIOSEO"), 4 - The current year, 5 - Opening HTML link
+#. tag, 6 - Closing HTML link tag.
+#: app/init/notices.php:171
+msgid "%1$sNote:%2$s %3$s will be discontinuing support for WordPress versions older than version 5.3 by the end of %4$s. %5$sRead more for additional information.%6$s"
+msgstr "%1$sВнимание:%2$s %3$s прекратит поддержку версий WordPress, предшествующих версии 5.3, к концу %4$s. %5$sЧитайте дополнительную информацию%6$s."
+
+#: app/Standalone/SetupWizard.php:64 app/Standalone/SetupWizard.php:65
+msgid "Setup Wizard"
+msgstr "Помощник настройки"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: app/Standalone/SetupWizard.php:166
+msgid "%1$s &rsaquo; Setup Wizard"
+msgstr "%1$s &rsaquo; Мастер установки"
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag, 3 - The
+#. plugin short name ("AIOSEO"), 4 - Opening HTML link tag, 5 - Closing HTML
+#. link tag.
+#: app/init/notices.php:87
+msgid "Your site is running an %1$soutdated version%2$s of PHP that is no longer supported and may cause issues with %3$s. Please contact your web hosting provider to update your PHP version or switch to a %4$srecommended WordPress hosting company%5$s."
+msgstr "На данном сайте используется %1$sустаревшая версия%2$s PHP, которая больше не поддерживается и может вызвать проблемы с %3$s. Обратитесь к поставщику услуг хостинга, чтобы обновить версию PHP, или переходите на %4$sрекомендованный хостинг WordPress%5$s."
+
+#: app/Traits/Helpers/Vue.php:215
+msgid "All"
+msgstr "Все"
+
+#: app/Traits/Helpers/Vue.php:221
+msgid "Broken"
+msgstr "Не работает"
+
+#: app/Traits/Helpers/Vue.php:227
+msgid "Redirects"
+msgstr "Переадресации"
+
+#: app/Traits/Helpers/Vue.php:233
+msgid "Dismissed"
+msgstr "Скрыта"
+
+#: app/Traits/Helpers/Wp.php:88
+msgid "Attachments"
+msgstr "Вложения"
+
+#. Translators: 1 - A plugin name (e.g. "MonsterInsights", "Broken Link
+#. Checker", etc.).
+#: languages/aioseo-broken-link-checker.php:23
+msgid "%1$s has an intuitive setup wizard to guide you through the setup process."
+msgstr "%1$s имеет интуитивно понятный помощник настройки, который проведет вас через процесс установки."
+
+#. Translators: 1 - The plugin name ("All in One SEO"), 2 - Company name
+#. ("Awesome Motive").
+#: languages/aioseo-broken-link-checker.php:31
+msgid "%1$s is brought to you by %2$s, the same team that’s behind the largest WordPress resource site, WPBeginner, the most popular lead-generation software, OptinMonster, the best WordPress analytics plugin, MonsterInsights and many more."
+msgstr "Плагин %1$s — детище команды %2$s, которая стоит за созданием множества продуктов, таких как WPBeginner — крупнейшая ресурсная площадка WordPress, OptinMonster — самое популярное программное обеспечение для привлечения потенциальных клиентов, а также MonsterInsights — лучший плагин для аналитики WordPress."
+
+#: languages/aioseo-broken-link-checker.php:38
+#: dist/assets/js/AboutUs.326a52c9.js:1
+msgid "A simple & powerful event calendar plugin for WordPress that comes with all the event management features including payments, scheduling, timezones, ticketing, recurring events, and more."
+msgstr "Простой и мощный плагин календаря событий для WordPress, который поставляется со всеми функциями управления событиями, включая платежи, планирование, часовые пояса, продажу билетов, повторяющиеся события и многое другое."
+
+#: languages/aioseo-broken-link-checker.php:44
+msgid "Activate"
+msgstr "Активировать"
+
+#. Translators: 1 - A plugin name (e.g. "MonsterInsights", "Broken Link
+#. Checker", etc.).
+#: languages/aioseo-broken-link-checker.php:49
+msgid "Activate %1$s"
+msgstr "Активация %1$s"
+
+#: languages/aioseo-broken-link-checker.php:52
+msgid "Activated"
+msgstr "Активировано"
+
+#: languages/aioseo-broken-link-checker.php:58
+msgid "Advanced SEO Modules"
+msgstr "Продвинутые модули SEO"
+
+#: languages/aioseo-broken-link-checker.php:61
+msgid "Advanced Settings"
+msgstr "Расширенные настройки"
+
+#: languages/aioseo-broken-link-checker.php:66
+msgid "An unknown error occurred, please try again later."
+msgstr "Произошла неизвестная ошибка. Повторите попытку позже."
+
+#: languages/aioseo-broken-link-checker.php:71
+msgid "Anchor"
+msgstr "Якорь"
+
+#: languages/aioseo-broken-link-checker.php:74
+msgid "And More..."
+msgstr "И многое другое..."
+
+#. Translators: 1 -An action verb ("delete", "dismiss", "recheck", etc.).
+#: languages/aioseo-broken-link-checker.php:82
+msgid "Are you sure you want to %1$s these URLs?"
+msgstr "%1$s эти URL?"
+
+#. Translators: 1 -An action verb ("delete", "dismiss", "recheck", etc.).
+#: languages/aioseo-broken-link-checker.php:94
+msgid "Are you sure you want to %1$s this URL?"
+msgstr "%1$s этот URL?"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/aioseo-broken-link-checker.php:102
+msgid "Before you can start using %1$s, you need to connect the plugin to your account."
+msgstr "Прежде чем начать работу с %1$s, необходимо подключить плагин к учетной записи."
+
+#. Translators: 1 - "AIOSEO".
+#: languages/aioseo-broken-link-checker.php:112
+msgid "Built by the team behind %1$s."
+msgstr "Сделано командой %1$s."
+
+#: languages/aioseo-broken-link-checker.php:115
+msgid "Cancel"
+msgstr "Отменить"
+
+#: languages/aioseo-broken-link-checker.php:118
+msgid "Check"
+msgstr "Проверить"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/aioseo-broken-link-checker.php:122
+msgid "Check this if you would like to remove ALL %1$s data upon plugin deletion. All data will be unrecoverable."
+msgstr "Отметьте этот пункт, если хотите удалить ВСЕ данные %1$s вместе с плагином. Восстановить данные будет нельзя."
+
+#: languages/aioseo-broken-link-checker.php:125
+msgid "Congratulations, your site is now connected!"
+msgstr "Поздравляем, ваш сайт подключен!"
+
+#: languages/aioseo-broken-link-checker.php:128
+msgid "Connect"
+msgstr "Подключить"
+
+#: languages/aioseo-broken-link-checker.php:131
+msgid "Connect to an Existing Account"
+msgstr "Подключить к действующей учетной записи"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/aioseo-broken-link-checker.php:139
+msgid "Connect Your Site with %1$s"
+msgstr "Подключите %1$s к своему сайту"
+
+#: languages/aioseo-broken-link-checker.php:142
+msgid "Connect Your Site with Broken Link Checker"
+msgstr "Подключите Broken Link Checker к своему сайту"
+
+#: languages/aioseo-broken-link-checker.php:145
+msgid "Could not connect site to Broken Link Checker. Please try again later."
+msgstr "Не удалось подключить Broken Link Checker к сайту. Повторите попытку позже."
+
+#: languages/aioseo-broken-link-checker.php:148
+msgid "Create a Free Account"
+msgstr "Создать учетную запись бесплатно"
+
+#: languages/aioseo-broken-link-checker.php:151
+msgid "Deactivated"
+msgstr "Деактивировано"
+
+#: languages/aioseo-broken-link-checker.php:158
+msgid "Delete"
+msgstr "Удалить"
+
+#: languages/aioseo-broken-link-checker.php:164
+msgid "Depending on the number of posts being scanned, this process can take some time. You can safely leave this page and check back later."
+msgstr "В зависимости от количества сканируемых записей процесс может занять некоторое время. Вы можете спокойно покинуть эту страницу и вернуться позже."
+
+#: languages/aioseo-broken-link-checker.php:167
+msgid "Disabled"
+msgstr "Отключено"
+
+#: languages/aioseo-broken-link-checker.php:170
+msgid "Disconnect"
+msgstr "Отключить"
+
+#: languages/aioseo-broken-link-checker.php:180
+#: dist/assets/js/Index.0b1435de.js:1
+msgid "Dismiss"
+msgstr "Закрыть"
+
+#: languages/aioseo-broken-link-checker.php:183
+msgid "Don't update the modified date for a page/post when a link is updated."
+msgstr "Не обновлять измененные данные страницы/записи при обновлении ссылки."
+
+#: languages/aioseo-broken-link-checker.php:201
+msgid "Edit Post"
+msgstr "Редактировать запись"
+
+#: languages/aioseo-broken-link-checker.php:204
+msgid "Edit URL"
+msgstr "Редактировать URL"
+
+#: languages/aioseo-broken-link-checker.php:207
+msgid "Enabled"
+msgstr "Включено"
+
+#: languages/aioseo-broken-link-checker.php:210
+msgid "Error"
+msgstr "Ошибка"
+
+#: languages/aioseo-broken-link-checker.php:216
+msgid "Exclude Posts"
+msgstr "Исключить записи"
+
+#: languages/aioseo-broken-link-checker.php:219
+msgid "Final URL"
+msgstr "Финальный URL"
+
+#: languages/aioseo-broken-link-checker.php:222
+msgid "Follow on Twitter"
+msgstr "Подписаться в Twitter"
+
+#: languages/aioseo-broken-link-checker.php:225
+msgid "Follow on YouTube"
+msgstr "Смотрите в YouTube"
+
+#: languages/aioseo-broken-link-checker.php:231
+msgid "General Settings"
+msgstr "Общие настройки"
+
+#: languages/aioseo-broken-link-checker.php:234
+msgid "Go Back"
+msgstr "Назад"
+
+#: languages/aioseo-broken-link-checker.php:237
+msgid "Go to Settings"
+msgstr "Открыть настройки"
+
+#: languages/aioseo-broken-link-checker.php:242
+msgid "Go to the Broken Links Report"
+msgstr "Открыть отчет о неработающих ссылках"
+
+#: languages/aioseo-broken-link-checker.php:245
+msgid "Here's what to do next:"
+msgstr "Вот что еще можно сделать:"
+
+#: languages/aioseo-broken-link-checker.php:248
+msgid "Hide"
+msgstr "Скрыть"
+
+#: languages/aioseo-broken-link-checker.php:251
+msgid "HTTP Status Code"
+msgstr "Код статуса HTTP"
+
+#: languages/aioseo-broken-link-checker.php:257
+msgid "Include"
+msgstr "Включить"
+
+#: languages/aioseo-broken-link-checker.php:260
+msgid "Include All Post Statuses"
+msgstr "Включить все статусы записей"
+
+#: languages/aioseo-broken-link-checker.php:263
+msgid "Include All Post Types"
+msgstr "Включить все типы записей"
+
+#: languages/aioseo-broken-link-checker.php:272
+msgid "Internal Link Assistant"
+msgstr "Ассистент по внутренним ссылкам"
+
+#. Translators: 1 - "AIOSEO".
+#: languages/aioseo-broken-link-checker.php:276
+msgid "Join 3,000,000+ Professionals who use %1$s to Improve Their Website Search Rankings."
+msgstr "Присоединяйтесь к 3 000 000 профессионалов, которые используют %1$s для оптимизации поискового ранжирования."
+
+#: languages/aioseo-broken-link-checker.php:279
+msgid "Join on Facebook"
+msgstr "Присоединиться на Facebook"
+
+#: languages/aioseo-broken-link-checker.php:282
+msgid "Join our Community"
+msgstr "Вступить в сообщество"
+
+#: languages/aioseo-broken-link-checker.php:285
+msgid "Launch Setup Wizard"
+msgstr "Запустить помощник настройки"
+
+#: languages/aioseo-broken-link-checker.php:291
+#: dist/assets/js/Index.0b1435de.js:1
+msgid "Learn More"
+msgstr "Подробнее"
+
+#: languages/aioseo-broken-link-checker.php:294
+msgid "Let's Get Started"
+msgstr "Начать настройку"
+
+#: languages/aioseo-broken-link-checker.php:297
+msgid "License Key"
+msgstr "Лицензионный ключ"
+
+#: languages/aioseo-broken-link-checker.php:300
+msgid "Limit Modified Date"
+msgstr "Зафиксировать дату изменения"
+
+#: languages/aioseo-broken-link-checker.php:303
+msgid "Link Last Checked"
+msgstr "Последняя проверка ссылки"
+
+#: languages/aioseo-broken-link-checker.php:309
+msgid "Link Text"
+msgstr "Текст ссылки"
+
+#: languages/aioseo-broken-link-checker.php:312
+msgid "Link Tweaks"
+msgstr "Оптимизация ссылки"
+
+#: languages/aioseo-broken-link-checker.php:321
+msgid "Manage"
+msgstr "Управление"
+
+#: languages/aioseo-broken-link-checker.php:324
+msgid "N/A"
+msgstr "Н/Д"
+
+#: languages/aioseo-broken-link-checker.php:327
+msgid "No"
+msgstr "Нет"
+
+#: languages/aioseo-broken-link-checker.php:338
+msgid "No, I changed my mind"
+msgstr "Нет, я передумал(а)"
+
+#: languages/aioseo-broken-link-checker.php:341
+msgid "Not Installed"
+msgstr "Не установлено"
+
+#: languages/aioseo-broken-link-checker.php:344
+msgid "Note: These settings only apply to the content of posts; not comments or custom fields."
+msgstr "Обратите внимание: эти настройки применяются только к содержимому записей, но не к комментариям или пользовательским полям."
+
+#: languages/aioseo-broken-link-checker.php:347
+msgid "Off"
+msgstr "Выкл."
+
+#: languages/aioseo-broken-link-checker.php:350
+msgid "On"
+msgstr "Вкл."
+
+#: languages/aioseo-broken-link-checker.php:353
+msgid "On-Page SEO Analysis"
+msgstr "Анализ SEO на странице"
+
+#: languages/aioseo-broken-link-checker.php:356
+msgid "OR"
+msgstr "ИЛИ"
+
+#: languages/aioseo-broken-link-checker.php:359
+msgid "Our goal is to take the pain out of optimizing your website for search engines."
+msgstr "Наша цель — максимально облегчить процесс оптимизации вашего сайта для поисковых систем."
+
+#: languages/aioseo-broken-link-checker.php:362
+msgid "Over the years, we found that most other WordPress SEO plugins were bloated, buggy, slow, and very hard to use. So we designed our plugin as an easy and powerful tool."
+msgstr "За годы работы мы выяснили, что большинство других плагинов WordPress для SEO были раздутыми, медленными, слишком сложными в использовании и часто давали сбои. Поэтому мы разработали этот плагин как простую и эффективную альтернативу."
+
+#: languages/aioseo-broken-link-checker.php:365
+msgid "Post Statuses"
+msgstr "Статусы записей"
+
+#: languages/aioseo-broken-link-checker.php:369
+msgid "Post Title"
+msgstr "Заголовок записи"
+
+#: languages/aioseo-broken-link-checker.php:372
+msgid "Post Types"
+msgstr "Типы записей"
+
+#: languages/aioseo-broken-link-checker.php:384
+msgid "recheck"
+msgstr "перепроверить"
+
+#: languages/aioseo-broken-link-checker.php:388
+msgid "Recheck"
+msgstr "Перепроверить"
+
+#: languages/aioseo-broken-link-checker.php:391
+msgid "Redirect Count"
+msgstr "Количество перенаправлений"
+
+#: languages/aioseo-broken-link-checker.php:394
+msgid "Redirection Manager"
+msgstr "Переадресация"
+
+#: languages/aioseo-broken-link-checker.php:397
+msgid "Remove"
+msgstr "Удалить"
+
+#: languages/aioseo-broken-link-checker.php:400
+msgid "Response Headers"
+msgstr "Заголовки ответа"
+
+#: languages/aioseo-broken-link-checker.php:403
+msgid "Response Time"
+msgstr "Время ответа"
+
+#: languages/aioseo-broken-link-checker.php:406
+msgid "Rich Snippets Schema"
+msgstr "Schema расширенных сниппетов"
+
+#: languages/aioseo-broken-link-checker.php:409
+msgid "Save and Continue"
+msgstr "Сохранить и продолжить"
+
+#: languages/aioseo-broken-link-checker.php:413
+msgid "Save Changes"
+msgstr "Сохранить изменения"
+
+#: languages/aioseo-broken-link-checker.php:416
+msgid "Scanning for links..."
+msgstr "Сканирование ссылок..."
+
+#: languages/aioseo-broken-link-checker.php:419
+msgid "seconds"
+msgstr "секунд"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/aioseo-broken-link-checker.php:423
+msgid "Select which Post Statuses you want to enable %1$s for."
+msgstr "Выберите статусы записей, для которых хотите включить %1$s."
+
+#: languages/aioseo-broken-link-checker.php:430
+msgid "SEO Optimizer"
+msgstr "Оптимизатор SEO"
+
+#: languages/aioseo-broken-link-checker.php:436
+msgid "Settings"
+msgstr "Настройки"
+
+#. Translators: 1 - A plugin name (e.g. "MonsterInsights", "Broken Link
+#. Checker", etc.).
+#: languages/aioseo-broken-link-checker.php:440
+msgid "Setup %1$s"
+msgstr "Установка %1$s"
+
+#: languages/aioseo-broken-link-checker.php:443
+msgid "Show"
+msgstr "Показать"
+
+#: languages/aioseo-broken-link-checker.php:446
+msgid "Skip this Step"
+msgstr "Пропустить этот шаг"
+
+#: languages/aioseo-broken-link-checker.php:449
+msgid "Status"
+msgstr "Статус"
+
+#: languages/aioseo-broken-link-checker.php:452
+msgid "Status Details"
+msgstr "Сведения о статусе"
+
+#: languages/aioseo-broken-link-checker.php:455
+#: dist/assets/js/Settings.12e68eac.js:1
+msgid "Status:"
+msgstr "Статус:"
+
+#: languages/aioseo-broken-link-checker.php:458
+msgid "Stop search engines from following broken links"
+msgstr "Не позволять поисковым системам переходить по неработающим ссылкам"
+
+#: languages/aioseo-broken-link-checker.php:461
+msgid "Success"
+msgstr "Готово"
+
+#: languages/aioseo-broken-link-checker.php:467
+#: dist/assets/js/AboutUs.326a52c9.js:1
+msgid "The #1 Stripe payments plugin for WordPress. Start accepting one-time and recurring payments on your WordPress site without setting up a shopping cart. No code required."
+msgstr "Платёжный плагин Stripe №1 для WordPress. Начните принимать разовые и регулярные платежи на своем сайте WordPress без настройки корзины. Программирование не требуется."
+
+#: languages/aioseo-broken-link-checker.php:476
+#: dist/assets/js/AboutUs.326a52c9.js:1
+msgid "The ExactMetrics Google Analytics for WordPress plugin helps you properly setup all the powerful Google Analytics tracking features without writing any code or hiring a developer."
+msgstr "Плагин ExactMetrics Google Analytics для WordPress поможет вам правильно настроить все мощные механизма отслеживания Google Analytics без написания кода или найма разработчика."
+
+#: languages/aioseo-broken-link-checker.php:464
+#: dist/assets/js/AboutUs.326a52c9.js:1
+msgid "The #1 affiliate management plugin for WordPress. Easily create an affiliate program for your eCommerce store or membership site within minutes and start growing your sales with the power of referral marketing."
+msgstr "Плагин управления партнёрскими программами №1 для WordPress. Легко создайте партнёрскую программу для своего электронного магазина или сайта с подпиской за считанные минуты и начните увеличивать свои продажи с помощью реферального маркетинга."
+
+#: languages/aioseo-broken-link-checker.php:473
+#: dist/assets/js/AboutUs.326a52c9.js:1
+msgid "The best WordPress eCommerce plugin for selling digital downloads. Start selling eBooks, software, music, digital art, and more within minutes. Accept payments, manage subscriptions, advanced access control, and more."
+msgstr "Лучший плагин WordPress для продажи цифровых товаров. Начните продавать электронные книги, программное обеспечение, музыку, шедевры цифрового искусства и многое другое за считанные минуты. Принимайте платежи, управляйте подписками, имейте расширенный контроль доступа и многое другое."
+
+#: languages/aioseo-broken-link-checker.php:485
+msgid "The license key provided is disabled. Please use a different key."
+msgstr "Введенный лицензионный ключ заблокирован. Введите другой ключ."
+
+#: languages/aioseo-broken-link-checker.php:488
+msgid "The license key provided is expired. Please renew your license or use a different key."
+msgstr "Срок действия введенного лицензионного ключа истек. Продлите лицензию или введите другой ключ."
+
+#: languages/aioseo-broken-link-checker.php:491
+msgid "The license key provided is invalid. Please use a different key."
+msgstr "Введенный лицензионный ключ недействителен. Введите другой ключ."
+
+#: languages/aioseo-broken-link-checker.php:494
+#: dist/assets/js/AboutUs.326a52c9.js:1
+msgid "The most advanced WordPress search plugin. Customize your WordPress search algorithm, reorder search results, track search metrics, and everything you need to leverage search to grow your business."
+msgstr "Самый продвинутый поисковый плагин WordPress. Настройте свой алгоритм поиска WordPress, измените порядок результатов поиска, отслеживайте показатели поиска и всё, что вам нужно, чтобы использовать поиск для развития своего бизнеса."
+
+#: languages/aioseo-broken-link-checker.php:497
+msgid "The original WordPress SEO plugin. Improve your WordPress SEO rankings and traffic with our comprehensive SEO tools and smart SEO optimizations!"
+msgstr "Оригинальный SEO-плагин для WordPress. Повысьте свой SEO-рейтинг и увеличьте трафик с помощью комплексных SEO-инструментов и интеллектуальной оптимизации!"
+
+#: languages/aioseo-broken-link-checker.php:500
+msgid "There was an error connecting to the licensing API. Please try again later."
+msgstr "Ошибка подключения к API лицензирования. Повторите попытку позже."
+
+#: languages/aioseo-broken-link-checker.php:508
+msgid "This action cannot be undone."
+msgstr "Это действие нельзя отменить."
+
+#: languages/aioseo-broken-link-checker.php:511
+msgid "This is your remaining quota, which is reset every month."
+msgstr "Это остатки вашей квоты. Она обновляется каждый месяц."
+
+#: languages/aioseo-broken-link-checker.php:514
+msgid "This license has reached the maximum number of activations. Please deactivate it from another site or purchase a new license."
+msgstr "Этот лицензия была активирована предельное количество раз. Заблокируйте ее на другом сайте или купите новую лицензию."
+
+#. Translators: 1 - An amount of time (e.g. "2 days" or "1 hour, 2 minutes and
+#. 3 seconds").
+#: languages/aioseo-broken-link-checker.php:518
+msgid "This link has been broken for %1$s."
+msgstr "Ссылка не работает уже %1$s."
+
+#: languages/aioseo-broken-link-checker.php:521
+msgid "This link is broken!"
+msgstr "Ссылка не работает!"
+
+#: languages/aioseo-broken-link-checker.php:524
+msgid "This link is working perfectly!"
+msgstr "Ссылка работает отлично!"
+
+#: languages/aioseo-broken-link-checker.php:527
+msgid "This link is working with a redirect."
+msgstr "Ссылка работает с перенаправлением."
+
+#: languages/aioseo-broken-link-checker.php:530
+msgid "This link still needs to be checked."
+msgstr "Ссылку необходимо проверить."
+
+#: languages/aioseo-broken-link-checker.php:533
+msgid "Title"
+msgstr "Заголовок"
+
+#: languages/aioseo-broken-link-checker.php:536
+msgid "To unlock a higher quota, consider"
+msgstr "Чтобы расширить квоту, попробуйте"
+
+#. Translators: 1 - "upgrading to Pro".
+#: languages/aioseo-broken-link-checker.php:541
+msgid "To unlock a higher quota, consider %1$s."
+msgstr "Чтобы расширить квоту, попробуйте %1$s."
+
+#: languages/aioseo-broken-link-checker.php:544
+msgid "to unlock support for external links."
+msgstr "чтобы открыть поддержку внешних ссылок."
+
+#: languages/aioseo-broken-link-checker.php:550
+#: dist/assets/js/AboutUs.326a52c9.js:1
+msgid "Turn your website visitors into brand ambassadors! Easily grow your email list, website traffic, and social media followers with the most powerful giveaways & contests plugin for WordPress."
+msgstr "Превратите посетителей своего сайта в представителей вашего бренда! Легко увеличивайте свой список адресов электронной почты, посещаемость веб-сайта и количество подписчиков в социальных сетях с помощью самого мощного плагина для бесплатных раздач и конкурсов для WordPress."
+
+#: languages/aioseo-broken-link-checker.php:556
+msgid "undismiss"
+msgstr "отменить скрытие"
+
+#: languages/aioseo-broken-link-checker.php:560
+msgid "Undismiss"
+msgstr "Отменить скрытие"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/aioseo-broken-link-checker.php:564
+msgid "Uninstall %1$s"
+msgstr "Удаление %1$s"
+
+#: languages/aioseo-broken-link-checker.php:574
+msgid "unlink"
+msgstr "отвязать"
+
+#: languages/aioseo-broken-link-checker.php:580
+msgid "Unlink"
+msgstr "Отвязать"
+
+#: languages/aioseo-broken-link-checker.php:583
+msgid "Update"
+msgstr "Обновить"
+
+#: languages/aioseo-broken-link-checker.php:586
+#: dist/assets/js/Index.0b1435de.js:1
+msgid "Upgrade to Pro"
+msgstr "Улучшить до Pro"
+
+#: languages/aioseo-broken-link-checker.php:589
+msgid "Upgrade Your Broken Link Checker License"
+msgstr "Обновите лицензию для Broken Link Checker"
+
+#: languages/aioseo-broken-link-checker.php:592
+msgid "upgrading to a higher plan"
+msgstr "переход на план более высокого уровня"
+
+#: languages/aioseo-broken-link-checker.php:595
+msgid "upgrading to Pro"
+msgstr "переход на Pro"
+
+#: languages/aioseo-broken-link-checker.php:600
+msgid "URL"
+msgstr "URL"
+
+#: languages/aioseo-broken-link-checker.php:611
+msgid "View Post"
+msgstr "Посмотреть запись"
+
+#: languages/aioseo-broken-link-checker.php:614
+msgid "Welcome"
+msgstr "Добро пожаловать"
+
+#. Translators: 1 - The plugin name ("All in One SEO"), 2 - The plugin name
+#. ("All in One SEO").
+#: languages/aioseo-broken-link-checker.php:618
+msgid "Welcome to %1$s"
+msgstr "К вашим услугам %1$s"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/aioseo-broken-link-checker.php:622
+msgid "Welcome to the %1$s Setup Wizard!"
+msgstr "Помощник настройки %1$s."
+
+#: languages/aioseo-broken-link-checker.php:625
+msgid "Yes"
+msgstr "Да"
+
+#. Translators: 1 -An action verb ("delete", "dismiss", "recheck", etc.).
+#: languages/aioseo-broken-link-checker.php:633
+msgid "Yes, I want to %1$s these URLs"
+msgstr "Да, я хочу %1$s эти URL"
+
+#. Translators: 1 -An action verb ("delete", "dismiss", "recheck", etc.).
+#: languages/aioseo-broken-link-checker.php:645
+msgid "Yes, I want to %1$s this URL"
+msgstr "Да, я хочу %1$s этот URL"
+
+#. Translators: 1 - The number of links, 2 - The expiration date.
+#: languages/aioseo-broken-link-checker.php:649
+msgid "You have a total quota of %1$s links, which renews on %2$s."
+msgstr "Вам доступна квота на %1$s ссылок. Она обновится %2$s."
+
+#: languages/aioseo-broken-link-checker.php:652
+msgid "Your account is connected!"
+msgstr "Учетная запись подключена!"
+
+#: languages/aioseo-broken-link-checker.php:655
+msgid "Yup, we know a thing or two about building awesome products that customers love."
+msgstr "Уж мы-то знаем толк в создании классных продуктов, которые нравятся пользователям."
+
+#: app/Utils/Helpers.php:147
+msgid "(no title)"
+msgstr "(без названия)"
+
+#. Translators: 1 - An amount of days.
+#: languages/aioseo-broken-link-checker.php:7
+msgid "%1$d day"
+msgid_plural "%1$d days"
+msgstr[0] "%1$d день"
+msgstr[1] "%1$d дня"
+msgstr[2] "%1$d дней"
+
+#. Translators: 1 - An amount of hours.
+#: languages/aioseo-broken-link-checker.php:11
+msgid "%1$d hour"
+msgid_plural "%1$d hours"
+msgstr[0] "%1$d час"
+msgstr[1] "%1$d часа"
+msgstr[2] "%1$d часов"
+
+#. Translators: 1 - An amount of minutes.
+#: languages/aioseo-broken-link-checker.php:15
+msgid "%1$d minute"
+msgid_plural "%1$d minutes"
+msgstr[0] "%1$d минута"
+msgstr[1] "%1$d минуты"
+msgstr[2] "%1$d минут"
+
+#. Translators: 1 - An amount of seconds.
+#: languages/aioseo-broken-link-checker.php:19
+msgid "%1$d second"
+msgid_plural "%1$d seconds"
+msgstr[0] "%1$d секунда"
+msgstr[1] "%1$d секунды"
+msgstr[2] "%1$d секунд"
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag, 3 - The
+#. PHP version, 4 - The current year, 5 - The short plugin name ("AIOSEO"), 6 -
+#. Opening HTML link tag, 7 - Closing HTML link tag.
+#: app/init/notices.php:110
+msgid "%1$sNote:%2$s Support for PHP %3$s will be discontinued in %4$s. After this, if no further action is taken, %5$s functionality will be disabled. %6$sRead more for additional information.%7$s"
+msgstr "%1$sПримечание:%2$s Поддержка %3$s будет прекращена в %4$s. Если после этого не будет предпринято никаких действий, функциональность %5$s будет нарушена. %6$sПодробности здесь.%7$s"
+
+#: languages/aioseo-broken-link-checker.php:176
+msgid "dismiss"
+msgstr "отклонить"

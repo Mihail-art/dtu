@@ -1,0 +1,709 @@
+.admin-color-fresh #redux-header{
+	background:#5575e3;
+    border-color: rgba(255, 255, 255, 0.32);
+	border-radius: 10px 10px 0 0;
+}
+.redux-container {
+    border-radius: 10px;
+	box-shadow: 0 0 15px rgba(0,0,0,0.1);
+	background: #edeef5;
+}
+.redux-main #redux-sticky #info_bar {
+    height: 45px;
+}
+.mv4_demo_filter_menu ul li {
+    padding: 10px 20px;
+    display: inline-block;
+    border: 2px solid #5575e3;
+    margin-right: 20px;
+	cursor:pointer;
+}
+.mv4_demo_filter_menu ul li.active {
+	border-color:#5575e3;
+	color:#5575e3;
+}
+.theme-browser .theme{
+    cursor: default !important;
+}
+.redux-container #redux-header .display_header span.redux-dev-mode-notice {
+    background-color: #222;
+} 
+.admin-color-fresh #redux-header .display_header span, .wp-customizer #redux-header .display_header span {
+    color: #222;
+}
+.admin-color-fresh .redux-container-switch .cb-enable.selected{
+    border-color: #5575e3 !important;
+    box-shadow: none !important;
+    background: #5575e3 !important;
+}
+.wp-core-ui .redux-main .button, .wp-core-ui .redux-main .button-secondary{
+	padding: 10px 22px;
+    height: auto;
+    font-size: 15px;
+    font-weight: 400;
+    box-shadow: none;
+    border-color: transparent;
+    background: #3a4462;
+    color: #ffffff;
+    border-radius: 100px; 
+}
+.wp-core-ui .redux-main .button:hover, .wp-core-ui .redux-main .button:focus{
+    background: #5575e3;
+    border-color: #edeef5;
+    color: #fcfcfc;
+}
+.wp-core-ui .redux-main .button-primary,.mv4_demo_filter_menu ul li {
+    color: #fff;
+    padding: 11px 22px !important;
+    text-decoration: none;
+    text-shadow: none;
+    border: none;
+    box-shadow: none;
+    border-radius: 100px;
+    background: #5575e3;
+}
+.mv4_demo_filter_menu ul li {
+	margin-right: 10px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: #3a4462;
+    border-radius: 0;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 10px 11px !important;
+    -webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    -ms-transition: all 0.3s;
+    transition: all 0.3s;
+}
+.mv4_demo_filter_menu ul li.active,.mv4_demo_filter_menu ul li:hover{
+	border-bottom:2px solid #5575e3;
+	color:#5575e3;
+}
+.wp-core-ui .redux-main .button-primary:disabled, .wp-core-ui .redux-main .button-primary[disabled]{
+    box-shadow: 0 1px 0 #5575e3 !important;
+    color: #fff !important;
+    text-shadow: none !important;
+	background: #5575e3 !important;
+    border-color: #5575e3 !important;
+}
+.wp-core-ui .redux-main .button-primary:focus, .wp-core-ui .redux-main .button-primary:hover {
+    border-color: #3a4462;
+    color: #fff;
+    background: #3a4462;
+}
+.redux-container #info_bar {
+    background: #fcfcfc;
+}
+.redux-sidebar{
+    background: #EDEEF5;
+}
+.redux-sidebar .redux-group-menu li a{
+    padding: 15px 4px 15px 14px;
+border-bottom-color: rgba(58, 68, 98, 0.08);
+    opacity: 1;
+    font-size: 14px;
+    color: #3A4462;
+}
+.redux-sidebar .redux-group-menu li a:hover {
+border-bottom-color: rgba(58, 68, 98, 0.08);
+    background:transparent;
+    color: #5575e3;
+}
+.admin-color-fresh .redux-sidebar .redux-group-menu li.activeChild.hasSubSections a, .admin-color-fresh .redux-sidebar .redux-group-menu li.active.hasSubSections a, .admin-color-fresh .redux-sidebar .redux-group-menu li.active a {
+    text-shadow: none;
+	background:transparent;
+    color: #5575e3;
+}
+.admin-color-fresh .redux-sidebar .redux-group-menu li.activeChild.hasSubSections ul.subsection li a {
+    background: #3a4462;
+}
+.admin-color-fresh .redux-sidebar .redux-group-menu li.activeChild.hasSubSections ul.subsection li.active a,  .admin-color-fresh .redux-sidebar .redux-group-menu li.activeChild.hasSubSections ul.subsection li a:hover, .admin-color-fresh .redux-sidebar .redux-group-menu li.activeChild.hasSubSections ul.subsection li.active a:hover {
+	color: #fcfcfc;
+    background: #5575e3;
+    text-shadow: none;
+}
+.wp-picker-container .wp-color-result.button{
+    border-radius: 3px;
+    padding: 0 0 0 30px;
+    font-size: 13px;
+}
+.wp-core-ui .redux-main .button-primary:focus {
+    outline: none;
+    box-shadow: none; 
+}
+.upload_button_div .media_upload_button, .upload_button_div .remove-image {
+    line-height: 20px;
+}
+.upload_button_div .media_upload_button{
+	background: #5575e3;
+    border: none;
+    color: #fff;
+}
+.wp-core-ui .redux-main .upload_button_div .media_upload_button:hover {
+    border: none;
+    color: #fff;
+    background: #5575e3;
+}
+.redux-main .upload_button_div .button.remove-image{
+    border: none;
+    color: #ffffff;
+}
+.redux-container .redux-group-tab .redux-section-field h3, .redux-container .redux-group-tab h2 {
+    display: inline-block;
+    font-size: 20px;
+    line-height: 32px;
+    border: none;
+    color: #3a4462;
+    font-weight: 700;
+	margin-bottom: 10px;
+}
+.admin-color-fresh  .redux-container-switch .cb-disable, .admin-color-fresh .redux-container-switch .cb-enable{
+	width: 60px;
+    text-align: center;
+    background: transparent!important;
+    border-color: #5575e3 !important;
+    color: #3a4462;
+    cursor: pointer;
+}
+.admin-color-fresh  .redux-container-switch .cb-disable.selected, .admin-color-fresh .redux-container-switch .cb-enable.selected{
+	color:#ffffff;
+}
+.admin-color-fresh  .redux-container-switch .cb-disable{
+	border-radius:0 100px 100px 0;
+}
+.admin-color-fresh .redux-container-switch .cb-enable{
+	border-radius:100px 0 0 100px;
+}
+.admin-color-fresh  .redux-container-switch .cb-disable span, .admin-color-fresh .redux-container-switch .cb-enable span{
+	width:100%;
+}
+.redux-main .wp-picker-container .wp-color-result.button {
+border-radius: 100px;
+    height: 33px !important;
+    width: 33px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+    background: #ffffff;
+    border: none;
+    margin-right: 125px !important;
+}
+.redux-main .wp-picker-container .wp-color-result.button:focus{
+	outline:none;
+}
+.redux-main .wp-picker-container .wp-color-result-text {
+    line-height: 33px;
+    border-radius: 100px;
+    background: #3a4462;
+    color: #ffffff;
+    border: none;
+    transform: translateX(10px);
+    width: 100px;
+}
+.redux-main .wp-picker-container .wp-color-result-text:hover {
+    background: #5575e3;
+}
+.redux-main .wp-picker-container .wp-color-result.button:hover{
+	background: #ffffff;
+}
+.admin-color-fresh .redux-container-switch .cb-disable.selected, .wp-customizer .redux-container-switch .cb-disable.selected{
+    background: #5575e3 !important;
+    border-color: #5575e3 !important;
+}
+.redux-main input[type=color], .redux-main input[type=date], .redux-main input[type=datetime-local], .redux-main input[type=datetime], .redux-main input[type=email], .redux-main input[type=month], .redux-main input[type=number], .redux-main input[type=password], .redux-main input[type=radio], .redux-main input[type=search], .redux-main input[type=tel], .redux-main input[type=text], .redux-main input[type=time], .redux-main input[type=url], .redux-main input[type=week], .redux-main select, .redux-main textarea{
+    height: 40px;
+    padding: 0 15px;
+    border-radius: 100px;
+    background: #edeef5;
+    border: none;
+}
+.redux-container .redux-main .input-append .add-on, .redux-container .redux-main .input-prepend .add-on{
+height: 40px;
+    width: 40px;
+    line-height: 40px;
+    padding: 0px;
+    border-radius: 100px 0 0 100px;
+    border: none;
+    background: #3a4462;
+    color: #ffffff;
+}
+.redux-main .select2-container .select2-choice{
+    height: 33px;
+    line-height: 30px;
+    border-radius: 0;
+    border: 1px solid #ddd;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,.07);
+}
+.redux-main .select2-container .select2-choice abbr{
+    top: 10px;
+}
+.redux-main .select2-container .select2-choice .select2-arrow{
+    border-left: 1px solid #ddd;
+}
+.redux-main .select2-container .select2-choice .select2-arrow b{
+    background-position: 0 4px;
+}
+.redux-main .wp-picker-open+.wp-picker-input-wrap input.button.button-small.wp-picker-default {
+    padding: 5px 15px 6px;
+}
+.select2-container-multi .select2-choices .select2-search-choice{
+    padding: 8px 5px 8px 18px;
+}
+.select2-container-multi .select2-search-choice-close{
+    top: 10px;
+}
+.admin-color-fresh .redux-container-image_select .redux-image-select-selected img, .wp-customizer .redux-container-image_select .redux-image-select-selected img {
+    border-color: #5575e3;
+}
+.redux-main #modern_options-modern-body-background .upload_button_div .button {
+    line-height: 18px;
+}
+.redux-main .redux-typography-container .input_wrapper input.mini{
+    height: 35px;
+}
+.redux-main .redux-typography-container .input_wrapper.font-size .input-append span.add-on, .redux-main .redux-typography-container .input_wrapper.line-height.redux-container-typography .add-on {
+    height: 27px;
+    line-height: 25px;
+}
+.redux-container .redux_field_th {
+    color: #3a4462;
+}
+.redux-container .redux_field_th {
+    color: #3a4462;
+}
+.redux-container-sorter ul {
+    background: #edeef5;
+    box-shadow: 0 0 16px rgba(0,0,0,0.05);
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+.redux-container .redux-group-tab .sortlist_modern-preheader-sorter h3 ,.redux-container .redux-group-tab .sortlist_preheader-sorter h3,.redux-container .redux-group-tab .sortlist_sticky-timer-sorter h3{
+    color: #fcfcfc;
+    text-transform: capitalize;
+    position: relative;
+    border: none;
+    z-index: 1;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.redux-container-sorter ul li {
+background: #fcfcfc;
+    color: #3a4462;
+    border-radius: 5px;
+    box-shadow: none;
+    border: 1px dashed #acacac;
+} 
+.redux-container .redux-group-tab .redux-container-sorter ul h3:before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    right: -20px;
+    left: -20px;
+    bottom: -10px;
+    background: #5575e3;
+    z-index: -1;
+    border-radius: 10px 10px 0 0;
+}
+.redux-main .select2-container .select2-choice {
+    border: none;
+    background: #edeef5;
+    height: 40px;
+    line-height: 40px;
+    padding: 0 15px;
+    border-radius: 100px;
+}
+.select2-container .select2-choice .select2-arrow {
+    border: none;
+    background: transparent;
+    right: 8px;
+    top: 4px;
+}
+.redux-main .select2-container .select2-choice .select2-arrow {
+    border: none;
+}
+.redux-main .select2-container .select2-choice abbr {
+    top: 14px;
+}
+.admin-color-fresh .select2-drop-active {
+    border: none;
+    padding: 15px 10px 5px;
+    border-radius: 10px;
+}
+.select2-search input {
+    min-height: 27px;
+    box-shadow: none;
+    border-radius: 100px;
+    padding: 0 15px;
+}
+.admin-color-fresh .select2-results .select2-highlighted, .wp-customizer .select2-results .select2-highlighted {
+    background: #5575e3;
+}
+.select2-results li {
+    border-radius: 5px;
+}
+input[type=checkbox]:checked:before {
+    color: #5575e3;
+}
+
+input[type=checkbox]:focus, input[type=color]:focus, input[type=date]:focus, input[type=datetime-local]:focus, input[type=datetime]:focus, input[type=email]:focus, input[type=month]:focus, input[type=number]:focus, input[type=password]:focus, input[type=radio]:focus, input[type=search]:focus, input[type=tel]:focus, input[type=text]:focus, input[type=time]:focus, input[type=url]:focus, input[type=week]:focus, select:focus, textarea:focus {
+    border-color: #5575e3;
+    box-shadow: 0 0 2px rgba(85, 117, 227, 0.76);
+}
+.select2-container-multi .select2-choices {
+    height: 40px;
+    background: #edeef5;
+    border-radius: 100px;
+}
+.select2-container-multi .select2-choices .select2-search-choice {
+    background: #3a4462;
+    color: #ffffff;
+    padding: 10px 25px;
+    border-radius: 100px;
+    border: none;
+    margin: 4px 0 3px 5px;
+}
+.select2-container-multi .select2-search-choice-close {
+    left: 11px;
+}
+.select2-container-multi .select2-choices {
+    height: 40px;
+    background: #edeef5;
+    border-radius: 20px;
+}
+.select2-container.select2-allowclear .select2-choice .select2-chosen {
+    margin-right: 22px;
+}
+.select2-container-multi .select2-choices {
+    display: inline-block;
+    max-width: 340px;
+    width: 100%;
+    border: none;
+}
+.wp-picker-container input[type=text].wp-color-picker {
+    height: 35px;
+}
+.wp-core-ui .redux-main .wp-picker-clear {
+    height: 35px;
+    padding: 0 15px;
+}
+.sp-replacer {
+    border-radius: 100px;
+}
+.sp-preview {
+    border-radius: 100px;
+    overflow: hidden;
+    border: none;
+}
+.sp-replacer {
+    border-radius: 100px;
+}
+.sp-preview {
+    border-radius: 100px;
+    overflow: hidden;
+    border: none;
+}
+.sp-container button {
+    background: #5575e3;
+    color: #ffffff;
+    border-radius: 100px;
+    padding: 7px 11px;
+    border: none;
+}
+.sp-container button:hover {
+    background: #3a4462;
+    border: none;
+}
+.select2-container-multi .select2-choices .select2-search-field input {
+    padding: 0 15px;
+    border: none;
+}
+.redux-container .redux-main .redux-container-typography .input-append .add-on {
+    border-radius: 0 100px 100px 0;
+    height: 34px !important;
+    line-height: 29px !important;
+}
+
+.redux-main .redux-typography-container .input_wrapper input.mini {
+    height: 40px;
+    border-radius: 100px 0 0 100px;
+}
+.redux-container .redux-main #section-table-section-theme-loader-start input.large-text {
+    margin-bottom: 15px;
+}
+.theme-browser .theme {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.theme-browser .theme.active .theme-name {
+    background: #5575e3;
+    padding: 10px 20px 17px;
+    font-weight: 700;
+    font-size: 18px;
+	box-shadow: none;
+}
+.theme-browser .theme .theme-name {
+    background: #edeef5;
+    color: #3a4462;
+}
+.theme-browser .theme .theme-actions, .theme-browser .theme.active .theme-actions {
+    bottom: 45px;
+    left: 0;
+    background: transparent;
+    text-align: center;
+	border:none;
+	box-shadow: none;
+}
+
+.theme-browser .theme .theme-actions .wbc-importer-buttons.importer-button {
+    height: 35px;
+    line-height: 35px;
+    padding: 0 20px !important;
+    font-size: 15px;
+    background: #42a042;
+}
+.theme-browser .theme .theme-actions .wbc-importer-buttons.import-demo-data{
+	background:#3a4462;
+}
+.theme-browser .theme .theme-actions .wbc-importer-buttons.import-demo-data:hover{
+	background:#5575e3;
+}
+
+.theme-browser .theme .theme-actions .wbc-importer-buttons .import-demo-data {
+    height: 35px;
+    line-height: 35px;
+    font-size: 15px;
+    padding: 0 20px !important;
+	background: #3a4462;
+}
+.theme-browser .theme .theme-actions .wbc-importer-buttons .import-demo-data:hover{
+	background:#5575e3;
+}
+.theme-browser .theme .more-details {top: 0;left: 0;right: 0;border-radius: 10px 10px 0 0;padding: 10px 10px;}
+
+.theme-browser .theme .more-details a {
+    color: #fff;
+    text-decoration: none;
+    text-shadow: none;
+    border: none;
+    box-shadow: none;
+    border-radius: 100px;
+    background: #5575e3;
+    height: 30px;
+    display: inline-block;
+    line-height: 30px;
+    padding: 0 20px;
+}
+
+.theme-browser .theme .more-details a:hover {
+    background: #3a4462;
+}
+.mv4_demo_filter_menu ul {
+    margin-bottom: 30px;
+	padding-right: 140px;
+	border-bottom: 1px solid #dfe0ea; 
+}
+.redux-sidebar > .redux-group-menu > li > a:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 3px;
+    height: 100%;
+    background: #5575e3;
+    transition: all 0.3s;
+    opacity: 0;
+}
+.redux-sidebar .redux-group-menu li a:hover:before ,.redux-sidebar .redux-group-menu li.active a:before ,.admin-color-fresh .redux-sidebar .redux-group-menu li.activeChild.hasSubSections a:before {
+    opacity:1;
+}
+.redux-container #redux-header .display_header h2 {
+    font-size: 35px;
+    font-weight: 700;
+    margin: 0;
+    text-transform: capitalize;
+}
+.admin-color-fresh #redux-header .display_header span, .wp-customizer #redux-header .display_header span {
+font-weight: 700;
+    color: #ffffff;
+    background: #3a4462;
+    padding: 2px 10px 3px;
+    border-radius: 100px;
+}
+.redux-container #redux-header .display_header {
+    float: none;
+    margin: 30px 0;
+    text-align: center;
+}
+.redux-container #redux-header .display_header .redux-dev-mode-notice-container {
+    margin-bottom: 20px;
+    position: static;
+}
+.redux-main textarea {
+    border-radius: 10px;
+    padding-top: 5px;
+	height:100px;
+}
+
+#modern_options-redux_import_export input#redux-import {
+    padding: 0 20px !important;
+}
+
+#modern_options-redux_import_export #redux-export-code-dl {
+    padding: 0 20px !important;
+    height: 40px;
+    line-height: 40px;
+    font-size: 15px;
+}
+#modern_options-redux_import_export input#redux-import:hover,#modern_options-redux_import_export input#redux-import:hover{
+	background:#3A4462;
+}
+#modern_options-redux_import_export .button-secondary {
+    height: 40px;
+    line-height: 37px;
+    padding: 0 20px;
+}
+#modern_options-redux_import_export .button-secondary:hover{
+	background:#5575E3;
+}
+.admin-color-fresh .redux-sidebar .redux-group-menu li.active.hasSubSections ul.subsection li a, .wp-customizer .redux-sidebar .redux-group-menu li.active.hasSubSections ul.subsection li a {
+    background: #3a4462;
+}
+.admin-color-fresh .redux-sidebar .redux-group-menu li.active.hasSubSections ul.subsection li a:hover {
+    background: #5575e3;
+    color: #ffffff;
+}
+.mv4_demo_filter_menu .button.mv4_theme_reset {
+    position: absolute;
+    top: 1px;
+    right: 0;
+    padding: 0 20px;
+    height: 40px;
+    line-height: 37px;
+}
+
+.mv4_demo_filter_menu {
+    position: relative;
+}
+.redux-container .redux-group-tab h2 {
+    position: relative;
+    z-index: 2;
+    font-size: 25px;
+    color: #5575e3;
+}
+
+
+/*.redux-container .redux-group-tab > .redux-section-desc:after {
+    content: "";
+    position: absolute;
+    top: -55px;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    background: #edeef5;
+    z-index: -1;
+    border-radius: 8px;
+}*/
+
+.redux-container .redux-group-tab > .redux-section-desc {
+padding: 0 0px 20px;
+    position: relative;
+    z-index: 1;
+    border-bottom: 1px solid #dfe0ea;
+}
+.postbox .redux-container .redux-group-tab .redux-section-title {
+    border: none;
+    padding-bottom: 0 !important;
+    margin-bottom: -1px !important;
+    font-size: 25px;
+    font-weight: 700;
+    color: #5575e3;
+    z-index: 2;
+    position: relative;
+}
+.redux-section-indent-start {
+    margin-left: 30px;
+}
+.vc_license-activation-notice{
+	display:none;
+}
+.admin-color-fresh .redux-sidebar .redux-group-menu li.active a .extraIconSubsections, .admin-color-fresh .redux-sidebar .redux-group-menu li.activeChild a .extraIconSubsections, .wp-customizer .redux-sidebar .redux-group-menu li.active a .extraIconSubsections, .wp-customizer .redux-sidebar .redux-group-menu li.activeChild a .extraIconSubsections{
+	display:inline-block; 
+}
+.redux-container .redux-main .form-table {
+    width: 94%;
+    margin-left: 2%;
+}
+.redux-container .redux-main input.large-text {
+    width: 384px;
+}
+.upload_button_div .media_upload_button,.upload_button_div .remove-image {
+    margin-top: 10px;
+}
+.redux-container-icon_select .redux-icon-select i, .redux-container-icon_select .redux-icon-select-selected i {
+    font-size: 20px;
+}
+.mt4_tutorials_wraper .mt4_video_frame {
+    width: 31.5%;
+    display: inline-block;
+    padding: 0 10px 20px;
+}
+
+.mt4_tutorials_wraper .mt4_video_frame iframe {
+    width: 100%;
+}
+#modern_options-uc_style.redux-container-image_select ul.redux-image-select li {
+    width: 30%;
+    padding: 0 8px 5px;
+}
+#modern_options-mt4_local_footer_preview ul li {
+    width: 49%;
+    display: inline-block;
+    padding: 0 3px 5px;
+    vertical-align: middle;
+}
+.themes .wbc-progress-back {
+    background: #ffffff;
+    padding: 3px;
+    border-radius: 100px;
+    height: 22px;
+}
+#modern_options-mt4_faq_tutorials h1 {
+    display: inline-block;
+    font-size: 20px;
+    line-height: 32px;
+    border: none;
+    color: #3a4462;
+    font-weight: 700;
+    margin-bottom: 10px;
+    margin-bottom: 0px;
+}
+
+#modern_options-mt4_faq_tutorials h4,#modern_options-mt4_faq_tutorials ul {
+    padding-left: 30px;
+}
+
+#modern_options-mt4_faq_tutorials ul li {
+    list-style: disc;
+    margin-bottom: 12px !important;
+}
+
+#modern_options-mt4_faq_tutorials ul {
+    margin-left: 20px;
+}
+
+#modern_options-mt4_faq_tutorials h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #5575e3;
+}
+@media only screen and (min-width: 1640px){
+.theme-browser .theme {
+    width: 22.7%;
+    margin: 0 2% 2% 0;
+}
+.theme-browser .theme:nth-child(4n),.theme-browser .theme:nth-child(3n){
+	margin-right:2%;
+}
+}

@@ -1,0 +1,538 @@
+# Translation of Plugins - WP Blog and Widgets - Development (trunk) in Russian
+# This file is distributed under the same license as the Plugins - WP Blog and Widgets - Development (trunk) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-08-10 06:54:37+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.0-alpha.11\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - WP Blog and Widgets - Development (trunk)\n"
+
+#: includes/wpbaw-functions.php:145
+msgid "Previous"
+msgstr "Назад"
+
+#: includes/wpbaw-functions.php:146
+msgid "Next"
+msgstr "Далее"
+
+#: includes/admin/wpbaw-how-it-work.php:104
+msgid "Demo"
+msgstr "Демонстрация"
+
+#. Author URI of the plugin
+msgid "https://www.essentialplugin.com/wordpress-plugin/wp-blog-and-widgets/"
+msgstr "https://www.essentialplugin.com/wordpress-plugin/wp-blog-and-widgets/"
+
+#: includes/admin/supports/gutenberg-block.php:197
+msgid "Essential Plugin Blocks"
+msgstr "Essential Plugin Bundle"
+
+#: includes/admin/wpbaw-how-it-work.php:99
+msgid "Check Documentation"
+msgstr "Ознакомиться с документацией"
+
+#. Author of the plugin
+msgid "WP OnlineSupport, Essential Plugin"
+msgstr "WP OnlineSupport, Essential Plugin"
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:19
+msgid "Layouts"
+msgstr "Макеты"
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:27
+msgid "Designs"
+msgstr "Дизайны"
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:43
+#: includes/admin/wpbaw-how-it-work.php:182
+msgid "WP Templating Features"
+msgstr "Возможности шаблонов WP "
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:51
+msgid "Shortcode Generator"
+msgstr "Генератор шорткодов "
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:54
+msgid "Play with all shortcode parameters with preview panel. No documentation required."
+msgstr "Воспроизведение всех параметров шорткада с помощью панели предварительного просмотра. Документация не требуется."
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:62
+msgid "Arrange your desired slides with your desired order and display."
+msgstr "Расположите слайды в нужном порядке и отобразите их."
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:67
+msgid "Page Builder Support"
+msgstr "Поддержка Page Builder"
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:70
+msgid "Gutenberg Block, Elementor, Bevear Builder, SiteOrigin, Divi, Visual Composer and Fusion Page Builder Support"
+msgstr "Поддержка блоков Gutenberg, Elementor, Bevear Builder, SiteOrigin, Divi, Visual Composer и Fusion Page Builder"
+
+#: includes/admin/class-wpbaw-admin.php:85
+msgid "More Premium - Settings"
+msgstr "Больше Премиум - Настройки"
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:19
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:27
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:35
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:43
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:51
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:59
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:67
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:75
+msgid "PRO"
+msgstr "PRO"
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:35
+msgid "Widgets"
+msgstr "Виджеты"
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:30
+msgid "120+. In lite version only one design."
+msgstr "120+. В lite версии всего два оформления."
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:38
+msgid "6. In lite version only one widget."
+msgstr "6. В версии lite только один виджет."
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:75
+msgid "Exclude Blog and Exclude Some Categories"
+msgstr "Исключить блог и некоторые категории"
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:78
+msgid "Do not display the blog & Do not display the blogs for particular categories."
+msgstr "Не отображать блог и Не отображать блоги для определенных категорий."
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:59
+msgid "Drag & Drop Slide Order Change"
+msgstr "Изменение порядка слайдов методом перетащить и оставить"
+
+#: includes/admin/metabox/wpbaw-post-setting-metabox-pro.php:46
+msgid "You can modify plugin html/designs in your current theme."
+msgstr "Вы можете изменить html/дизайн плагина в вашей текущей теме."
+
+#: wpos-plugins/includes/admin/views/dashboard.php:44
+msgid "Sorry, It looks like that you do not have permission to install the plugin."
+msgstr "Извините, похоже, у вас нет разрешения на установку плагина."
+
+#: wpos-plugins/includes/admin/views/dashboard.php:45
+#: wpos-plugins/includes/admin/views/dashboard.php:319
+msgid "You can take a look at our all plugins at"
+msgstr "Вы можете ознакомиться со всеми нашими плагинами на"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:45
+#: wpos-plugins/includes/admin/views/dashboard.php:319
+msgid "here"
+msgstr "здесь"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:59
+msgid "Essential Plugin"
+msgstr "Essential Plugin"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:67
+msgid "All Essential Plugins"
+msgstr "Все основные плагины"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:68
+msgid "Utility Plugins"
+msgstr "Плагины утилит"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:69
+msgid "Sliders"
+msgstr "Слайдеры"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:70
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:75
+msgid "Search Plugins e.g popup"
+msgstr "Поиск плагинов, например, popup"
+
+#. translators: %s: Plugin author.
+#: wpos-plugins/includes/admin/views/dashboard.php:110
+msgid "By %s"
+msgstr "Автор %s"
+
+#. translators: %s: Plugin name and version.
+#: wpos-plugins/includes/admin/views/dashboard.php:139
+msgid "Install %s now"
+msgstr "Установить %s сейчас"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:141
+msgid "Install Now"
+msgstr "Установить сейчас"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:146
+msgctxt "plugin"
+msgid "Cannot Install"
+msgstr "Невозможно установить"
+
+#. translators: %s: Plugin name and version.
+#: wpos-plugins/includes/admin/views/dashboard.php:161
+msgid "Update %s now"
+msgstr "Обновить %s сейчас"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:163
+msgid "Update Now"
+msgstr "Обновить сейчас"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:168
+msgctxt "plugin"
+msgid "Cannot Update"
+msgstr "Невозможно обновить"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:179
+msgctxt "plugin"
+msgid "Active"
+msgstr "Активные"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:182
+msgid "Activate"
+msgstr "Активировать"
+
+#. translators: %s: Plugin name.
+#: wpos-plugins/includes/admin/views/dashboard.php:184
+msgctxt "plugin"
+msgid "Activate %s"
+msgstr "Активировать %s"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:195
+msgid "Network Activate"
+msgstr "Активировать для сети"
+
+#. translators: %s: Plugin name.
+#: wpos-plugins/includes/admin/views/dashboard.php:197
+msgctxt "plugin"
+msgid "Network Activate %s"
+msgstr "Активировать для сети %s"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:210
+msgctxt "plugin"
+msgid "Installed"
+msgstr "Установлен"
+
+#. translators: %s: Plugin name and version.
+#: wpos-plugins/includes/admin/views/dashboard.php:221
+msgid "More information about %s"
+msgstr "Больше информации про %s"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:268
+msgid "Last Updated:"
+msgstr "Последнее обновление:"
+
+#. translators: %s: Human-readable time difference.
+#: wpos-plugins/includes/admin/views/dashboard.php:271
+msgid "%s ago"
+msgstr "%s назад"
+
+#. translators: %s: Number of millions.
+#: wpos-plugins/includes/admin/views/dashboard.php:281
+msgctxt "Active plugin installations"
+msgid "%s+ Million"
+msgid_plural "%s+ Million"
+msgstr[0] "Более %s миллиона"
+msgstr[1] "Более %s миллионов"
+msgstr[2] "Более %s миллионов"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:285
+msgctxt "Active plugin installations"
+msgid "Less Than 10"
+msgstr "Менее 10"
+
+#. translators: %s: Number of installations.
+#: wpos-plugins/includes/admin/views/dashboard.php:290
+msgid "%s Active Installations"
+msgstr "%s Активные установки"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:297
+msgid "Untested with your version of WordPress"
+msgstr "Не тестировалось с вашей версией WordPress"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:299
+msgid "<strong>Incompatible</strong> with your version of WordPress"
+msgstr "<strong>Несовместимо</strong> с вашей версией WordPress"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:301
+msgid "<strong>Compatible</strong> with your version of WordPress"
+msgstr "<strong>Совместимо</strong> с вашей версией WordPress"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:312
+msgid "Sorry, No result found. Please refine your search."
+msgstr "Извините, ничего не найдено. Уточните свой поиск."
+
+#: wpos-plugins/includes/admin/class-espbw-admin.php:36
+msgid "Install Popular Plugins From Us"
+msgstr "Установка популярных плагинов из WPOS"
+
+#: includes/admin/wpbaw-how-it-work.php:120
+msgid "Gutenberg Support"
+msgstr "Поддержка Gutenberg"
+
+#: includes/admin/wpbaw-how-it-work.php:128
+msgid "How it Work"
+msgstr "Как это работает"
+
+#: includes/admin/wpbaw-how-it-work.php:132
+msgid "Step-1. Go to the Gutenberg editor of your page."
+msgstr "Шаг 1. Перейдите в редактор Gutenberg вашей страницы."
+
+#: includes/admin/wpbaw-how-it-work.php:153
+msgid "Enjoyed this plugin? You can help by rate this plugin <a href=\"%s\" target=\"_blank\">5 stars!"
+msgstr "Вам понравился этот плагин? Вы можете помочь, оценив этот плагин <a href=\"%s\" target=\"_blank\">5 звезд!"
+
+#: includes/admin/wpbaw-how-it-work.php:58
+msgid "Getting Started"
+msgstr "Приступая к работе"
+
+#: includes/admin/wpbaw-how-it-work.php:133
+msgid "Step-2. Search \"blog post\" keyword in the Gutenberg block list."
+msgstr "Шаг-2. Найдите ключевое слово \"blog post\" в списке блоков Gutenberg."
+
+#: includes/admin/wpbaw-how-it-work.php:134
+msgid "Step-3. Add any block of blog post and you will find its relative options on the right end side."
+msgstr "Шаг 3. Добавьте любой блок записи блога, и вы найдете его относительные параметры на правой стороне."
+
+#: wpos-plugins/includes/admin/class-espbw-admin.php:36
+msgid "Essential Plugins Bundle By WP OnlineSuport"
+msgstr "Essential Plugins Bundle от WP OnlineSuport"
+
+#: wpos-plugins/includes/admin/views/dashboard.php:223
+msgid "More Details"
+msgstr "Детали"
+
+#: includes/wpbaw-post-types.php:23 assets/js/blocks.build.js:1
+msgid "blog"
+msgstr "блог"
+
+#: includes/admin/wpbaw-how-it-work.php:91
+msgid "Display recent blog posts"
+msgstr "Отображение свежих записей в блоге"
+
+#. Description of the plugin
+msgid "Display Blog on your website with list and in grid view. Also work with Gutenberg shortcode block."
+msgstr "Отображение блога на вашем сайте виде списка или сетки. Также работайте с блоком шорткодов Gutenberg."
+
+#: wp-blog-and-widgets.php:182
+msgid "Thank you for activating %s"
+msgstr "Спасибо за активацию %s"
+
+#: wp-blog-and-widgets.php:183
+msgid "It looks like you had PRO version %s of this plugin activated. To avoid conflicts the extra version has been deactivated and we recommend you delete it."
+msgstr "Похоже, у вас активирована PRO версия %s этого плагина. Во избежание конфликтов дополнительная версия была деактивирована, и мы рекомендуем вам удалить ее."
+
+#: includes/admin/class-wpbaw-admin.php:49
+msgid "Upgrade To PRO - WP Blog and Widget"
+msgstr "Обновить до PRO - WP Blog and Widget"
+
+#: includes/admin/class-wpbaw-admin.php:49
+msgid "Upgrade To PRO"
+msgstr "Обновить до PRO"
+
+#: wpos-analytics/includes/class-anylc-admin.php:224
+msgid "Opt Out"
+msgstr "Отказаться"
+
+#: wpos-analytics/includes/class-anylc-admin.php:230
+msgid "Opt In"
+msgstr "Принять участие"
+
+#: wpos-analytics/includes/class-anylc-admin.php:418
+#: wpos-analytics/includes/class-anylc-admin.php:437
+#: wpos-analytics/includes/class-anylc-admin.php:456
+#: wpos-plugins/includes/admin/views/dashboard.php:318
+msgid "Sorry, Something happened wrong."
+msgstr "Извините, что-то пошло не так."
+
+#: wpos-analytics/wpos-analytics.php:60 wpos-analytics/wpos-analytics.php:72
+#: wpos-plugins/wpos-recommendation.php:60
+#: wpos-plugins/wpos-recommendation.php:72
+msgid "Cheatin&#8217; huh?"
+msgstr "Хакер, что ли?"
+
+#: includes/admin/class-wpbaw-admin.php:43
+msgid "How it works, our plugins and offers"
+msgstr "Как это работает, наши плагины и предложения"
+
+#: includes/admin/class-wpbaw-admin.php:43
+#: includes/admin/wpbaw-how-it-work.php:38
+msgid "How It Works"
+msgstr "Как это работает"
+
+#: includes/admin/wpbaw-how-it-work.php:72
+msgid "How Shortcode Works"
+msgstr "Как работает шорткод"
+
+#: includes/admin/wpbaw-how-it-work.php:77
+msgid "Step-2. Put below shortcode as per your need."
+msgstr "Шаг 2. Поместите ниже шорткод в соответствии с вашими потребностями."
+
+#: includes/admin/wpbaw-how-it-work.php:84
+msgid "All Shortcodes"
+msgstr "Все шорткоды"
+
+#: includes/admin/wpbaw-how-it-work.php:96
+msgid "Documentation"
+msgstr "Документация"
+
+#: includes/admin/wpbaw-how-it-work.php:149
+msgid "Help to improve this plugin!"
+msgstr "Помогите улучшить плагин!"
+
+#: includes/admin/wpbaw-how-it-work.php:50
+msgid "How It Works - Display and Shortcode"
+msgstr "Как это работает - отображение и шорткод"
+
+#: includes/admin/wpbaw-how-it-work.php:63
+msgid "Step-2: Go to \"Blog --> Add blog tab\"."
+msgstr "Step-2: Перейдите на вкладку Блог -- > Добавить блог."
+
+#: includes/admin/wpbaw-how-it-work.php:64
+msgid "Step-3: Add blog title, description, category, and images as featured image."
+msgstr "Шаг 3: Добавьте заголовок блога, описание, категорию и изображения в качестве изображения записи."
+
+#: includes/admin/wpbaw-how-it-work.php:76
+msgid "Step-1. Create a page like Blog OR Our Blog."
+msgstr "Step-1. Создайте такую страницу, как Блог или Наш блог."
+
+#: includes/admin/wpbaw-how-it-work.php:87
+msgid "Blog in List View"
+msgstr "Блог в виде списка"
+
+#: includes/admin/wpbaw-how-it-work.php:88
+msgid "Display blog in grid 1"
+msgstr "Отображать блог в сетке 1"
+
+#: includes/admin/wpbaw-how-it-work.php:89
+msgid "Display blog in grid 2"
+msgstr "Отображать блог в сетке 2"
+
+#: includes/admin/wpbaw-how-it-work.php:90
+msgid "Display blog in grid 3"
+msgstr "Отображать блог в сетке 3"
+
+#: includes/admin/wpbaw-how-it-work.php:62
+msgid "Step-1: This plugin create a BLOG menu tab in WordPress menu with custom post type.\"."
+msgstr "Шаг 1: Этот плагин создает вкладку меню БЛОГ в меню WordPress с пользовательским типом записи»."
+
+#. Plugin Name of the plugin
+msgid "WP Blog and Widgets"
+msgstr "WP Blog and Widget"
+
+#: includes/shortcode/wpbaw-blog-shortcode.php:190
+#: includes/shortcode/wpbaw-recent-blog-shortcode.php:175
+#: assets/js/blocks.build.js:1
+msgid "Read More"
+msgstr "Подробнее"
+
+#: includes/wpbaw-post-types.php:91
+msgid "Blog Category"
+msgstr "Категория блога"
+
+#: includes/wpbaw-post-types.php:90
+msgid "New Category Name"
+msgstr "Название новой категории"
+
+#: includes/shortcode/wpbaw-blog-shortcode.php:150
+#: includes/shortcode/wpbaw-blog-shortcode.php:175
+#: includes/shortcode/wpbaw-recent-blog-shortcode.php:136
+#: includes/shortcode/wpbaw-recent-blog-shortcode.php:161
+msgid "By"
+msgstr "От"
+
+#: includes/wpbaw-post-types.php:89
+msgid "Add New Category"
+msgstr "Добавить новую категорию"
+
+#: includes/wpbaw-post-types.php:87
+msgid "Edit Category"
+msgstr "Изменить категорию"
+
+#: includes/wpbaw-post-types.php:88
+msgid "Update Category"
+msgstr "Обновить категорию"
+
+#: includes/wpbaw-post-types.php:86
+msgid "Parent Category:"
+msgstr "Родительская категория:"
+
+#: includes/wpbaw-post-types.php:83
+msgid "Search Category"
+msgstr "Поиск категории"
+
+#: includes/wpbaw-post-types.php:84
+msgid "All Category"
+msgstr "Все категории"
+
+#: includes/wpbaw-post-types.php:85
+msgid "Parent Category"
+msgstr "Родительская категория"
+
+#: includes/widgets/class-wpbaw-blog.php:112
+msgid "Display Thumbnail"
+msgstr "Отображать миниатюру"
+
+#: includes/wpbaw-post-types.php:25
+msgid "Add New Blog"
+msgstr "Ваш новый блог"
+
+#: includes/wpbaw-post-types.php:26
+msgid "Edit Blog"
+msgstr "Изменить блог"
+
+#: includes/wpbaw-post-types.php:27
+msgid "New Blog"
+msgstr "Новый блог"
+
+#: includes/wpbaw-post-types.php:28
+msgid "View Blog"
+msgstr "Посмотреть блог"
+
+#: includes/wpbaw-post-types.php:29
+msgid "Search Blog"
+msgstr "Поиск по блогу"
+
+#: includes/wpbaw-post-types.php:30
+msgid "No Blog Items found"
+msgstr "Элементы блога не найдены"
+
+#: includes/wpbaw-post-types.php:31
+msgid "No Blog Items found in Trash"
+msgstr "Элементы блога не найдены в корзине"
+
+#: includes/widgets/class-wpbaw-blog.php:88
+msgid "All"
+msgstr "Выбрать всё"
+
+#: includes/widgets/class-wpbaw-blog.php:106
+msgid "Display Category"
+msgstr "Отображать рубрику"
+
+#: includes/wpbaw-post-types.php:81 includes/wpbaw-post-types.php:82
+msgid "Category"
+msgstr "Категория"
+
+#: includes/widgets/class-wpbaw-blog.php:76
+msgid "Number of Items "
+msgstr "Количество элементов: "
+
+#: includes/widgets/class-wpbaw-blog.php:100
+msgid "Display Date"
+msgstr "Отображение даты"
+
+#: includes/widgets/class-wpbaw-blog.php:69
+msgid "Title "
+msgstr "Название:"
+
+#: includes/widgets/class-wpbaw-blog.php:24
+msgid "Displayed Latest Blog post  in a sidebar"
+msgstr "Отображение последних записей блога в боковой панели"
+
+#: includes/widgets/class-wpbaw-blog.php:26
+#: includes/widgets/class-wpbaw-blog.php:30
+msgid "Latest Blog Widget"
+msgstr "Виджет последнего блога"
